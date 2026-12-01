@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T00:33:28+00:00",
+  "generated": "2026-12-01T01:03:46+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "competition_type": "cup",
       "country": "Uruguay",
       "round": "Semi-finals",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "2352",
       "home_team": "Danubio",
       "home_slug": "danubio",
