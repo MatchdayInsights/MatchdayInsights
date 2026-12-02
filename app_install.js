@@ -435,3 +435,44 @@ document.addEventListener("click", function (e) {
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+
+// A club name next to a milestone pennant shrinks until its longest word
+// fits its own column (Greg, 2026-12: "the pendant shouldn't overlap any
+// text"). The CSS already keeps the pennant in its own column and breaks a
+// word only as a last resort; this makes the last resort rare.
+(function () {
+  // Widest word of the name at its current size, measured to the fraction
+  // of a pixel (scrollWidth rounds, and a name 0.5px too wide still broke).
+  function widest(el) {
+    // The probe sits inside the name, so it has exactly its font (Chrome
+    // leaves the computed "font" shorthand empty, so copying it failed).
+    var text = el.textContent || "", probe = document.createElement("span"), max = 0;
+    probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;left:0;top:0";
+    el.appendChild(probe);
+    text.split(/\s+/).forEach(function (w) {
+      if (!w) return;
+      probe.textContent = w;
+      max = Math.max(max, probe.getBoundingClientRect().width);
+    });
+    probe.remove();
+    return max;
+  }
+  function fit() {
+    var el = document.querySelector(".club-header.has-pn .club-name");
+    if (!el) return;
+    el.style.removeProperty("font-size");
+    var cs = getComputedStyle(el);
+    var room = el.getBoundingClientRect().width - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0) - 2;
+    var size = parseFloat(cs.fontSize) || 40, w = widest(el), n = 0;
+    // "important": the phone styles set the name's size with !important.
+    while (w > room && size > 18 && n++ < 6) {
+      size = Math.max(18, Math.floor(size * room / w));
+      el.style.setProperty("font-size", size + "px", "important");
+      w = widest(el);
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fit); else fit();
+  var t = null;
+  window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fit, 200); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();

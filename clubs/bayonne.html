@@ -45,7 +45,7 @@
 @media (max-width:600px){.nav-club b{font-size:19px}.nav-club span{font-size:11px}
   .site-nav.club-on .nav-logo{display:none}.site-nav.club-on .nav-club{margin-left:0}}
 </style>
-
+<style>:root{--club:#34afe4;--club-ink:#ffffff;--club-pill:rgba(255,255,255,.16);--club-line:#34afe4}</style>
 <!-- mi-app-2026-11g --><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" sizes="32x32" href="/app_icons/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/app_icons/favicon-16.png"><link rel="apple-touch-icon" href="/app_icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="MD Insights"><meta name="application-name" content="MD Insights"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/mi-app.css"><script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.json"}}]},"eagerness":"moderate"}]}</script><link rel="stylesheet" href="/mi-type.css"><script src="/app_install.js" defer></script></head>
 <body>
 
@@ -64,18 +64,21 @@
   </div>
 </nav>
 
-<main class="club-page" data-tid="10166" data-data="../club_data/bayonne.json">
+<main class="club-page cb" data-tid="10166" data-data="../club_data/bayonne.json">
   <a class="back-to-rankings" href="../index.html">← See Full Rankings</a>
-  <div class="club-header cc" style="--club:#bbe4f6">
+  <div class="club-header cc" style="--club:#34afe4">
     <img class="club-crest" src="https://media.api-sports.io/football/teams/10166.png" alt="Bayonne crest" onerror="if(this.src.indexOf('/crests/')<0){this.src='../crests/10166.png'}else{this.parentNode.classList.remove('cc');this.remove()}">
     <div class="club-meta"><span class="fi fi-fr"></span> <a href="../countries/france.html" style="color: inherit;">France</a> &nbsp;·&nbsp; <a href="../leagues/france-national-2.html" style="color: inherit;">National 2</a></div>
     <h1 class="club-name">Bayonne</h1>
 
+    <div class="club-big"><b data-live="rank">#1610</b><span>in the world</span></div>
     <div class="club-rank">Rank <span data-live="rank">#1610</span> &nbsp;·&nbsp; UEFA <span data-live="conf">#918</span> &nbsp;·&nbsp; France <span data-live="ctry">#51</span> &nbsp;·&nbsp; Rating <span data-live="elo">863.2</span>
-    <div class="record-statement"><a href="../six-degrees.html?c=10166" style="color:inherit">4 wins from beating Arsenal &rsaquo;</a></div></div>
+    <div class="loc-line" lang="fr">Classement mondial : Bayonne est n° 1610 mondial et n° 51 en France.</div></div>
     <div style="margin-top:12px"><button class="star" type="button" data-star data-i="10166" data-n="Bayonne" data-s="bayonne"></button> <a class="star" href="../compare.html?a=10166" style="text-decoration:none;margin-left:6px">&#8644; Compare</a></div>
     <script src="../myclubs.js" defer></script>
   </div>
+
+  <div class="club-ms"><div><span>Best ever</span><b>#1523 · Oct 2026</b></div><div><span>Winning run</span><b>3 in a row</b></div><div><span>In a year</span><b>up 342 places</b></div></div>
 
   
 <!-- club-summary -->
@@ -258,10 +261,10 @@
 .cr-row{display:grid;grid-template-columns:minmax(90px,1.1fr) 2fr auto;gap:8px;align-items:center;padding:8px 12px;font-size:13px}
 .cr-row+.cr-row{border-top:1px solid var(--border)}
 .cr-rd{color:var(--muted);font-size:12px}
-.cr-op{display:flex;align-items:center;gap:6px;min-width:0}
+.cr-op{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:center;column-gap:8px;min-width:0}
 .cr-op span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cr-op a{color:inherit;text-decoration:none}
-.cr-op img{width:18px;height:18px;object-fit:contain;flex:none}
+.cr-op img{width:20px;height:20px;object-fit:contain;object-position:center;justify-self:center}
 .cr-sc{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .cr-sc i{font-style:normal;font-size:11px;font-weight:700;display:inline-block;width:18px;text-align:center;border-radius:4px;margin-left:6px;color:#fff}
 .cr-sc i.W{background:#22a052}.cr-sc i.L{background:#dc3b3b}.cr-sc i.D{background:#9a9a9a}
