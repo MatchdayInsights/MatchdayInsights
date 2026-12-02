@@ -476,3 +476,12 @@ html body main.cb :is(.stat-card,.chart-wrap){border-top:3px solid var(--club)}
   html body main.cb .club-big b{font-size:38px;letter-spacing:-1px}
   html body main.cb .club-big span{margin:0}
 }
+
+/* Cup / continental runs: every crest in the same 22px slot, centred in it,
+   so the logos make one straight line down the card whatever the crest's
+   shape (Greg, 2026-12: "center the logos on the cup run"). A row with no
+   crest keeps the slot, so its name lines up too. Same rule is in
+   club_cups.CUP_CSS for new pages. */
+html body .cr-op{display:grid!important;grid-template-columns:22px minmax(0,1fr)!important;align-items:center;column-gap:8px!important;justify-content:start!important;text-align:left!important}
+html body .cr-op img{width:20px!important;height:20px!important;object-fit:contain;object-position:center;justify-self:center;margin:0!important}
+html body .cr-op>span{grid-column:2}
