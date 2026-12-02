@@ -168,7 +168,9 @@ th .rank-in{display:block;font-size:8px;letter-spacing:1px;margin-top:3px;white-
 .rc-g .m.r{text-align:right}
 .rc-g .c{font-size:11px;color:var(--text2,#7880a0);text-align:center}
 .rc-cr{width:20px;height:20px;object-fit:contain;flex:none}
+.rc-up{color:#22a052}.rc-dn{color:#dc3b3b}
 .up{color:#22a052}.dn{color:#dc3b3b}
+.rc-g .m>.up,.rc-g .m>.rc-up{color:#22a052!important;background:none!important;border:0!important;padding:0!important;margin:0!important;font:inherit!important;grid-column:auto!important;letter-spacing:0!important}
 .rc-l{list-style:none;padding:0;margin:0}
 .rc-l li{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid rgba(128,128,128,.16);font-size:14px}
 .rc-l li .n{flex:1;min-width:0;font-weight:500}
