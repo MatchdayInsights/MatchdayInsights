@@ -428,3 +428,51 @@ html body .rr-t.h { text-align: right; }
 html body .rr-t.w { font-weight: 650; }
 html body .rr-s { text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
 html body .rr-s a { color: var(--green, #3dba5e); text-decoration: none; }
+
+/* The fans' own language under the rank on club pages in Spanish,
+   Portuguese, Indonesian and Polish-speaking countries (Greg, 2026-12). */
+.loc-line{font-size:12.5px;color:var(--text2,#7880a0);margin-top:6px;line-height:1.4;text-transform:none;letter-spacing:.1px}
+
+/* A soft green glow (Greg, 2026-12: "a green glow to make it more lively
+   than just all off-white or all-black"; the side glows were tried and
+   removed). Top-left and bottom-right of the page, and a faint halo under
+   the top bar. Light and dark, the phone's setting and the button alike. */
+:root{--mi-glow:rgba(34,160,82,.09);--mi-halo:rgba(34,160,82,.30)}
+@media (prefers-color-scheme: dark){html:not([data-theme="light"]){--mi-glow:rgba(34,160,82,.16);--mi-halo:rgba(34,160,82,.45)}}
+html[data-theme="dark"]{--mi-glow:rgba(34,160,82,.16);--mi-halo:rgba(34,160,82,.45)}
+html body{background-image:radial-gradient(720px 440px at 0% 0%,var(--mi-glow),transparent 70%),
+  radial-gradient(720px 440px at 100% 100%,var(--mi-glow),transparent 70%);background-repeat:no-repeat}
+html body .site-nav{box-shadow:0 12px 26px -16px var(--mi-halo)}
+
+/* Club pages in the club's colours (Greg, 2026-12, "B"). Only pages built
+   with a usable crest colour carry main.cb and the --club / --club-ink /
+   --club-pill values (generate_club_page.club_brand); others keep the dark
+   header and the green glow. The menu, buttons and links stay green - only
+   the header, the page's glow and the cards' top edge change. */
+:root{--club-amt:16%}
+@media (prefers-color-scheme: dark){html:not([data-theme="light"]){--club-amt:24%}}
+html[data-theme="dark"]{--club-amt:24%}
+html body:has(main.club-page.cb){background-image:radial-gradient(760px 460px at 0% 0%,color-mix(in srgb,var(--club) var(--club-amt),transparent),transparent 70%),
+  radial-gradient(720px 440px at 100% 100%,color-mix(in srgb,var(--club) var(--club-amt),transparent),transparent 70%)}
+html body main.cb .club-header.cc{grid-template-columns:auto minmax(0,1fr) auto;border-radius:14px;border-bottom:0;
+  color:var(--club-ink);box-shadow:0 10px 30px -14px var(--club);
+  background:radial-gradient(420px 260px at 100% 0%,rgba(255,255,255,.22),transparent 70%),
+    linear-gradient(135deg,var(--club) 0%,color-mix(in srgb,var(--club) 70%,#000) 100%)!important}
+html body main.cb .club-header.cc :is(.club-meta,.club-name,.club-rank,.record-statement,.top1-streak,.club-rank div,.club-rank a){color:var(--club-ink)!important}
+html body main.cb .club-header.cc .club-meta{opacity:.85}
+html body main.cb .club-header.cc .club-rank a{text-decoration:underline}
+html body main.cb .club-header.cc :is(.record-box-green,.record-box-red){border-color:currentColor;background:var(--club-pill)}
+html body main.cb .club-header.cc .star{background:var(--club-pill)!important;color:var(--club-ink)!important;border-color:transparent!important;text-decoration:none!important}
+html body main.cb .club-header.cc .club-crest{filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+html body main.cb .club-big{grid-column:3;grid-row:1/4;text-align:right;align-self:center;padding-left:12px;line-height:1}
+html body main.cb .club-big b{display:block;font-size:64px;font-weight:800;letter-spacing:-2px;font-variant-numeric:tabular-nums}
+html body main.cb .club-big span{display:block;margin-top:6px;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;opacity:.85}
+html body main.cb .club-header .loc-line{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;
+  background:var(--club-pill);color:var(--club-ink)!important;font-weight:600;font-size:13px;border-radius:14px}
+html body main.cb :is(.stat-card,.chart-wrap){border-top:3px solid var(--club)}
+@media (max-width:600px){
+  html body main.cb .club-header.cc{grid-template-columns:64px minmax(0,1fr)}
+  html body main.cb .club-big{grid-column:1/-1;grid-row:auto;display:flex;align-items:baseline;gap:8px;text-align:left;padding:10px 0 0}
+  html body main.cb .club-big b{font-size:38px;letter-spacing:-1px}
+  html body main.cb .club-big span{margin:0}
+}

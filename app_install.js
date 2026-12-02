@@ -394,3 +394,44 @@ document.addEventListener("click", function (e) {
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
 })();
+
+// Sharp crests (Greg, 2026-12: "on web, logos are coming across blurry").
+// crests/ holds 64px copies; a crest shown bigger than that on the screen
+// (match page scoreboards, wide screens, sharp displays) swaps to
+// API-Football's full-size picture, as the club page header does. Only a
+// crest whose own copy loaded is swapped - the wrong crests (fetch_crests.
+// WRONG_CRESTS) have no copy, so they never are. If the big one fails, the
+// copy comes back. Pages drawn later (live, tabs) are caught too.
+(function () {
+  var RE = /(?:^|\/)crests\/(\d+)\.png(?:\?.*)?$/;
+  function sharpen(img) {
+    if (img.__miSharp) return;
+    var m = RE.exec(img.getAttribute("src") || "");
+    if (!m || !img.complete || !img.naturalWidth) return;
+    var w = img.getBoundingClientRect().width * (window.devicePixelRatio || 1);
+    if (w <= 66) return;                          // the copy is sharp enough here
+    img.__miSharp = 1;
+    var own = img.src, big = new Image();
+    big.onload = function () { if (big.naturalWidth > img.naturalWidth) img.src = big.src; };
+    big.onerror = function () { img.src = own; };
+    big.src = "https://media.api-sports.io/football/teams/" + m[1] + ".png";
+  }
+  function scan(root) {
+    var imgs = (root || document).querySelectorAll ? (root || document).querySelectorAll('img[src*="crests/"]') : [];
+    for (var i = 0; i < imgs.length; i++) {
+      var im = imgs[i];
+      if (im.complete) sharpen(im);
+      else im.addEventListener("load", function () { sharpen(this); }, {once: true});
+    }
+  }
+  function start() {
+    scan(document);
+    var t = null;
+    if (window.MutationObserver) new MutationObserver(function () {
+      clearTimeout(t); t = setTimeout(function () { scan(document); }, 150);
+    }).observe(document.body, {childList: true, subtree: true});
+    var r = null;
+    window.addEventListener("resize", function () { clearTimeout(r); r = setTimeout(function () { scan(document); }, 300); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
