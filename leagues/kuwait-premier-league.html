@@ -255,6 +255,97 @@ table.hist-table{min-width:0}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 <!-- /league-jump -->
 <div class="lh" id="strength"><h2>League strength over time</h2><p>The average rating of its clubs, month by month. 836 in Oct 2025, 807 now (<b style="color:var(--red)">-29</b>).</p><svg viewBox="0 0 900 220" role="img" aria-label="Average club rating over time"><line class="gl" x1="56" x2="820" y1="194.0" y2="194.0"/><text class="ax" x="50" y="198.0" text-anchor="end">797</text><line class="gl" x1="56" x2="820" y1="134.0" y2="134.0"/><text class="ax" x="50" y="138.0" text-anchor="end">825</text><line class="gl" x1="56" x2="820" y1="74.0" y2="74.0"/><text class="ax" x="50" y="78.0" text-anchor="end">853</text><line class="gl" x1="56" x2="820" y1="14.0" y2="14.0"/><text class="ax" x="50" y="18.0" text-anchor="end">880</text><text class="ax" x="208.8" y="214" text-anchor="middle">2026</text><path class="ln" d="M56.0,109.4 L106.9,130.5 L157.9,119.8 L208.8,109.2 L259.7,108.7 L310.7,68.6 L361.6,67.7 L412.5,46.4 L463.5,35.6 L514.4,35.6 L565.3,35.6 L616.3,92.8 L667.2,105.9 L718.1,118.2 L769.1,172.4 L820.0,172.4"/><circle class="pt" cx="820.0" cy="172.4" r="4"/><text class="pl" x="828.0" y="176.4">807</text></svg></div><style>
+.llc{padding:18px 32px 10px}
+.llc h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;
+  text-transform:uppercase;margin:0 0 4px;color:var(--text)}
+.llc p{font-size:13px;color:var(--text2);margin:0 0 10px;max-width:760px}
+.llc-pick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.llc-chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:4px 6px 4px 10px;
+  border-radius:999px;border:1px solid var(--border);background:var(--surface,transparent);color:var(--text);cursor:pointer}
+.llc-chip i{width:12px;height:3px;border-radius:2px;display:inline-block}
+.llc-chip b{font-weight:400;color:var(--text2);padding:0 4px}
+.llc select{font-size:12.5px;padding:5px 8px;border-radius:999px;border:1px solid var(--border);
+  background:var(--surface,transparent);color:var(--text)}
+.llc svg{width:100%;max-width:900px;height:auto;display:block;touch-action:pan-y}
+.llc .ax{fill:var(--muted);font-family:'JetBrains Mono',monospace;font-size:11px}
+.llc .gl{stroke:var(--border);stroke-width:1}
+.llc .tip{font-size:12px;color:var(--text2);min-height:18px;margin-top:4px}
+@media (max-width:640px){.llc{padding:14px 16px 6px}}
+</style><section class="llc" id="llc"><h2>Points won, season by season</h2><p>The share of the available points each club won in Premier League, every season since 2025-26. This season's top three are in colour - add any club to compare. A gap means the club was in another division that season. The dashed end is this season, still being played.</p><div class="llc-pick"></div><svg viewBox="0 0 900 300" role="img" aria-label="Points won by each club, season by season"></svg><div class="tip"></div><script type="application/json">{"s":["2025-26","2026-27"],"c":[{"i":"3535","n":"Al Kuwait","c":"#3c54a5","k":0,"v":[76.8,91.7],"top":true},{"i":"3537","n":"Al Qadsia","c":"#f6cc24","k":0,"v":[56.5,75.0],"top":true},{"i":"3540","n":"Kazma","c":"#0c8ecf","k":0,"v":[55.1,70.8],"top":true},{"i":"3536","n":"Al Nasar","c":"#b6383c","k":0,"v":[33.3,59.3],"top":false},{"i":"3538","n":"Al Salmiyah","c":"#028a44","k":0,"v":[53.6,54.2],"top":false},{"i":"3532","n":"Al Arabi","c":"#0f793b","k":0,"v":[56.5,50.0],"top":false},{"i":"3533","n":"Al Fahaheel","c":"#f2272a","k":0,"v":[31.9,37.0],"top":false},{"i":"3541","n":"Al Shabab","c":"#595dc0","k":0,"v":[33.3,33.3],"top":false},{"i":"3539","n":"Al Tadhamon","c":"#2e3191","k":0,"v":[34.9,33.3],"top":false},{"i":"3534","n":"Al Jahra","c":"#ec162a","k":0,"v":[19.0,25.9],"top":false},{"i":"3542","n":"Al Sahel","c":"#fcd20a","k":0,"v":[null,20.8],"top":false},{"i":"3543","n":"Al Sulaibikhat","c":"#eb101a","k":0,"v":[null,18.5],"top":false}],"live":true}</script></section><script>
+(function(){
+var box=document.getElementById('llc'); if(!box) return;
+var D; try{D=JSON.parse(box.querySelector('script[type="application/json"]').textContent)}catch(e){return}
+var svg=box.querySelector('svg'), pick=box.querySelector('.llc-pick'), tip=box.querySelector('.tip');
+var W=900,H=300,PL=44,PR=34,PT=12,PB=26, S=D.s.length;
+// Drawn at the box's real width, so the labels stay 11px on a phone.
+function size(){W=Math.max(320,Math.min(900,Math.round(box.clientWidth||900)));H=W<600?250:300;PL=W<600?38:44;
+  svg.setAttribute('viewBox','0 0 '+W+' '+H)}
+var chosen=D.c.filter(function(c){return c.top}).map(function(c){return c.i});
+function dark(){var t=document.documentElement.getAttribute('data-theme');
+  return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function hex(c){var m=/^#(..)(..)(..)$/.exec(c||'');return m?[parseInt(m[1],16),parseInt(m[2],16),parseInt(m[3],16)]:null}
+function near(a,b){a=hex(a);b=hex(b);if(!a||!b)return false;
+  return Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1])+Math.abs(a[2]-b[2])<90}
+// Clubs with no crest colour get a clear one of their own (by place in the
+// list, so it never changes while you pick).
+var SPARE=['#257de0','#f47230','#00b894','#ee7fac','#6a4ce2','#f2a600'];
+function colour(c){ if(!c.c) return SPARE[D.c.indexOf(c)%SPARE.length];
+  if(c.k) return dark()?'#e6e8ee':'#141414'; return c.c }
+var lo=100,hi=0; D.c.forEach(function(c){c.v.forEach(function(v){if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}})});
+lo=Math.max(0,Math.floor((lo-5)/10)*10); hi=Math.min(100,Math.ceil((hi+5)/10)*10);
+function x(i){return PL+(S===1?0:i*(W-PL-PR)/(S-1))}
+function y(v){return PT+(hi-v)/(hi-lo)*(H-PT-PB)}
+function path(v,from,to){var d='',pen=false;for(var i=from;i<=to;i++){if(v[i]==null){pen=false;continue}
+  d+=(pen?'L':'M')+x(i).toFixed(1)+','+y(v[i]).toFixed(1);pen=true}return d}
+function draw(){
+  size();
+  var grey=dark()?'rgba(255,255,255,.14)':'rgba(0,0,0,.13)', s='';
+  for(var g=lo;g<=hi;g+=10){s+='<line class="gl" x1="'+PL+'" x2="'+(W-PR)+'" y1="'+y(g)+'" y2="'+y(g)+'"/>'+
+    '<text class="ax" x="'+(PL-6)+'" y="'+(y(g)+4)+'" text-anchor="end">'+g+'%</text>'}
+  var every=Math.ceil(S/Math.max(2,Math.floor((W-PL-PR)/62)));
+  D.s.forEach(function(l,i){ if((S-1-i)%every) return;
+    s+='<text class="ax" x="'+x(i)+'" y="'+(H-6)+'" text-anchor="'+(i===S-1?'end':i===0?'start':'middle')+'">'+l+'</text>'});
+  var used=[];
+  var order=D.c.filter(function(c){return chosen.indexOf(c.i)<0}).concat(chosen.map(function(i){return D.c.find(function(c){return c.i===i})}).filter(Boolean));
+  order.forEach(function(c){
+    var on=chosen.indexOf(c.i)>=0, col=on?colour(c):grey, w=on?3:1.5;
+    // Two chosen clubs of nearly the same colour: the later one is dashed.
+    var dash=on&&used.some(function(u){return near(u,col)})?' stroke-dasharray="7 5"':'';
+    if(on)used.push(col);
+    var last=S-1, solid=D.live?last-1:last;
+    s+='<path d="'+path(c.v,0,solid)+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round"'+dash+' data-i="'+c.i+'"/>';
+    if(D.live&&c.v[last]!=null&&c.v[last-1]!=null)
+      s+='<path d="M'+x(last-1)+','+y(c.v[last-1])+'L'+x(last)+','+y(c.v[last])+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-dasharray="3 4" opacity=".9"/>';
+    if(on) c.v.forEach(function(v,i){ if(v!=null) s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="3.5" fill="'+col+'"/>'});
+  });
+  // Invisible wide hit lines so a tap anywhere near a line picks it.
+  D.c.forEach(function(c){ s+='<path d="'+path(c.v,0,S-1)+'" fill="none" stroke="transparent" stroke-width="14" data-i="'+c.i+'" style="cursor:pointer"/>' });
+  svg.innerHTML=s; chips();
+}
+function chips(){
+  var h=chosen.map(function(i){var c=D.c.find(function(z){return z.i===i});if(!c)return'';
+    return '<button class="llc-chip" data-x="'+i+'"><i style="background:'+colour(c)+'"></i>'+esc(c.n)+'<b>×</b></button>'}).join('');
+  var opts='<option value="">+ Add a club</option>'+D.c.filter(function(c){return chosen.indexOf(c.i)<0})
+    .map(function(c){return '<option value="'+c.i+'">'+esc(c.n)+'</option>'}).join('');
+  pick.innerHTML=h+'<select aria-label="Add a club">'+opts+'</select>';
+}
+function esc(t){return String(t).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+pick.addEventListener('click',function(e){var b=e.target.closest('[data-x]');if(!b)return;
+  chosen=chosen.filter(function(i){return i!==b.getAttribute('data-x')});draw()});
+pick.addEventListener('change',function(e){if(e.target.value){chosen.push(e.target.value);draw()}});
+svg.addEventListener('click',function(e){var p=e.target.closest('[data-i]');if(!p)return;var i=p.getAttribute('data-i');
+  var c=D.c.find(function(z){return z.i===i});
+  if(chosen.indexOf(i)<0)chosen.push(i);
+  var pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;var q=pt.matrixTransform(svg.getScreenCTM().inverse());
+  var k=Math.max(0,Math.min(S-1,Math.round((q.x-PL)/((W-PL-PR)/Math.max(S-1,1)))));
+  tip.textContent=c.n+' · '+D.s[k]+': '+(c.v[k]==null?'not in this division':Math.round(c.v[k])+'% of points');
+  draw()});
+draw();
+if(window.matchMedia)matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+var rt=null;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150)});
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script><style>
 .lt-wrap{padding:18px 20px 6px;border-bottom:1px solid var(--border);scroll-margin-top:66px}
 .lt-wrap>*{max-width:820px;margin-left:auto;margin-right:auto}
 .lt-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}

@@ -255,6 +255,97 @@ table.hist-table{min-width:0}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 <!-- /league-jump -->
 <div class="lh" id="strength"><h2>League strength over time</h2><p>The average rating of its clubs, month by month. 967 in Sep 2025, 1,022 now (<b style="color:var(--green)">+55</b>).</p><svg viewBox="0 0 900 220" role="img" aria-label="Average club rating over time"><line class="gl" x1="56" x2="820" y1="194.0" y2="194.0"/><text class="ax" x="50" y="198.0" text-anchor="end">935</text><line class="gl" x1="56" x2="820" y1="134.0" y2="134.0"/><text class="ax" x="50" y="138.0" text-anchor="end">968</text><line class="gl" x1="56" x2="820" y1="74.0" y2="74.0"/><text class="ax" x="50" y="78.0" text-anchor="end">1,002</text><line class="gl" x1="56" x2="820" y1="14.0" y2="14.0"/><text class="ax" x="50" y="18.0" text-anchor="end">1,035</text><text class="ax" x="247.0" y="214" text-anchor="middle">2026</text><path class="ln" d="M56.0,137.2 L103.8,114.0 L151.5,83.1 L199.2,97.8 L247.0,141.7 L294.8,152.2 L342.5,175.9 L390.2,175.5 L438.0,162.2 L485.8,162.2 L533.5,129.2 L581.2,129.2 L629.0,168.7 L676.8,134.1 L724.5,32.1 L772.2,37.9 L820.0,37.9"/><circle class="pt" cx="820.0" cy="37.9" r="4"/><text class="pl" x="828.0" y="41.9">1,022</text></svg></div><style>
+.llc{padding:18px 32px 10px}
+.llc h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;
+  text-transform:uppercase;margin:0 0 4px;color:var(--text)}
+.llc p{font-size:13px;color:var(--text2);margin:0 0 10px;max-width:760px}
+.llc-pick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.llc-chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:4px 6px 4px 10px;
+  border-radius:999px;border:1px solid var(--border);background:var(--surface,transparent);color:var(--text);cursor:pointer}
+.llc-chip i{width:12px;height:3px;border-radius:2px;display:inline-block}
+.llc-chip b{font-weight:400;color:var(--text2);padding:0 4px}
+.llc select{font-size:12.5px;padding:5px 8px;border-radius:999px;border:1px solid var(--border);
+  background:var(--surface,transparent);color:var(--text)}
+.llc svg{width:100%;max-width:900px;height:auto;display:block;touch-action:pan-y}
+.llc .ax{fill:var(--muted);font-family:'JetBrains Mono',monospace;font-size:11px}
+.llc .gl{stroke:var(--border);stroke-width:1}
+.llc .tip{font-size:12px;color:var(--text2);min-height:18px;margin-top:4px}
+@media (max-width:640px){.llc{padding:14px 16px 6px}}
+</style><section class="llc" id="llc"><h2>Points won, season by season</h2><p>The share of the available points each club won in Pro League, every season since 2025-26. This season's top three are in colour - add any club to compare. A gap means the club was in another division that season. The dashed end is this season, still being played.</p><div class="llc-pick"></div><svg viewBox="0 0 900 300" role="img" aria-label="Points won by each club, season by season"></svg><div class="tip"></div><script type="application/json">{"s":["2025-26","2026-27"],"c":[{"i":"2872","n":"Al-Wasl FC","c":"#f8ed01","k":0,"v":[61.5,70.4],"top":true},{"i":"2871","n":"Al-Jazira","c":"#6c0c17","k":0,"v":[56.4,75.0],"top":true},{"i":"2874","n":"Sharjah FC","c":"#3557a6","k":0,"v":[37.2,75.0],"top":true},{"i":"2865","n":"Al Ain","c":"#693489","k":0,"v":[87.2,70.8],"top":false},{"i":"2870","n":"Shabab Al Ahli Dubai","c":"#1b9746","k":0,"v":[74.4,66.7],"top":false},{"i":"2875","n":"Al Wahda FC","c":"#841844","k":0,"v":[51.3,58.3],"top":false},{"i":"10155","n":"Al Nasr","c":"#6e59c0","k":0,"v":[48.7,45.8],"top":false},{"i":"2879","n":"Ajman","c":"#ef944b","k":0,"v":[41.0,41.7],"top":false},{"i":"4912","n":"Khorfakkan","c":"#26914a","k":0,"v":[34.6,33.3],"top":false},{"i":"2876","n":"Al-Ittihad Kalba","c":"#f8f101","k":0,"v":[30.8,33.3],"top":false},{"i":"22321","n":"Dubai United","c":"#141414","k":1,"v":[null,33.3],"top":false},{"i":"2873","n":"Al-Dhafra","c":"#0707f6","k":0,"v":[28.2,22.2],"top":false},{"i":"2877","n":"Baniyas SC","c":"#45a4d4","k":0,"v":[34.6,20.8],"top":false},{"i":"2869","n":"Hatta SC","c":"#0d6596","k":0,"v":[null,12.5],"top":false}],"live":true}</script></section><script>
+(function(){
+var box=document.getElementById('llc'); if(!box) return;
+var D; try{D=JSON.parse(box.querySelector('script[type="application/json"]').textContent)}catch(e){return}
+var svg=box.querySelector('svg'), pick=box.querySelector('.llc-pick'), tip=box.querySelector('.tip');
+var W=900,H=300,PL=44,PR=34,PT=12,PB=26, S=D.s.length;
+// Drawn at the box's real width, so the labels stay 11px on a phone.
+function size(){W=Math.max(320,Math.min(900,Math.round(box.clientWidth||900)));H=W<600?250:300;PL=W<600?38:44;
+  svg.setAttribute('viewBox','0 0 '+W+' '+H)}
+var chosen=D.c.filter(function(c){return c.top}).map(function(c){return c.i});
+function dark(){var t=document.documentElement.getAttribute('data-theme');
+  return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function hex(c){var m=/^#(..)(..)(..)$/.exec(c||'');return m?[parseInt(m[1],16),parseInt(m[2],16),parseInt(m[3],16)]:null}
+function near(a,b){a=hex(a);b=hex(b);if(!a||!b)return false;
+  return Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1])+Math.abs(a[2]-b[2])<90}
+// Clubs with no crest colour get a clear one of their own (by place in the
+// list, so it never changes while you pick).
+var SPARE=['#257de0','#f47230','#00b894','#ee7fac','#6a4ce2','#f2a600'];
+function colour(c){ if(!c.c) return SPARE[D.c.indexOf(c)%SPARE.length];
+  if(c.k) return dark()?'#e6e8ee':'#141414'; return c.c }
+var lo=100,hi=0; D.c.forEach(function(c){c.v.forEach(function(v){if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}})});
+lo=Math.max(0,Math.floor((lo-5)/10)*10); hi=Math.min(100,Math.ceil((hi+5)/10)*10);
+function x(i){return PL+(S===1?0:i*(W-PL-PR)/(S-1))}
+function y(v){return PT+(hi-v)/(hi-lo)*(H-PT-PB)}
+function path(v,from,to){var d='',pen=false;for(var i=from;i<=to;i++){if(v[i]==null){pen=false;continue}
+  d+=(pen?'L':'M')+x(i).toFixed(1)+','+y(v[i]).toFixed(1);pen=true}return d}
+function draw(){
+  size();
+  var grey=dark()?'rgba(255,255,255,.14)':'rgba(0,0,0,.13)', s='';
+  for(var g=lo;g<=hi;g+=10){s+='<line class="gl" x1="'+PL+'" x2="'+(W-PR)+'" y1="'+y(g)+'" y2="'+y(g)+'"/>'+
+    '<text class="ax" x="'+(PL-6)+'" y="'+(y(g)+4)+'" text-anchor="end">'+g+'%</text>'}
+  var every=Math.ceil(S/Math.max(2,Math.floor((W-PL-PR)/62)));
+  D.s.forEach(function(l,i){ if((S-1-i)%every) return;
+    s+='<text class="ax" x="'+x(i)+'" y="'+(H-6)+'" text-anchor="'+(i===S-1?'end':i===0?'start':'middle')+'">'+l+'</text>'});
+  var used=[];
+  var order=D.c.filter(function(c){return chosen.indexOf(c.i)<0}).concat(chosen.map(function(i){return D.c.find(function(c){return c.i===i})}).filter(Boolean));
+  order.forEach(function(c){
+    var on=chosen.indexOf(c.i)>=0, col=on?colour(c):grey, w=on?3:1.5;
+    // Two chosen clubs of nearly the same colour: the later one is dashed.
+    var dash=on&&used.some(function(u){return near(u,col)})?' stroke-dasharray="7 5"':'';
+    if(on)used.push(col);
+    var last=S-1, solid=D.live?last-1:last;
+    s+='<path d="'+path(c.v,0,solid)+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round"'+dash+' data-i="'+c.i+'"/>';
+    if(D.live&&c.v[last]!=null&&c.v[last-1]!=null)
+      s+='<path d="M'+x(last-1)+','+y(c.v[last-1])+'L'+x(last)+','+y(c.v[last])+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-dasharray="3 4" opacity=".9"/>';
+    if(on) c.v.forEach(function(v,i){ if(v!=null) s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="3.5" fill="'+col+'"/>'});
+  });
+  // Invisible wide hit lines so a tap anywhere near a line picks it.
+  D.c.forEach(function(c){ s+='<path d="'+path(c.v,0,S-1)+'" fill="none" stroke="transparent" stroke-width="14" data-i="'+c.i+'" style="cursor:pointer"/>' });
+  svg.innerHTML=s; chips();
+}
+function chips(){
+  var h=chosen.map(function(i){var c=D.c.find(function(z){return z.i===i});if(!c)return'';
+    return '<button class="llc-chip" data-x="'+i+'"><i style="background:'+colour(c)+'"></i>'+esc(c.n)+'<b>×</b></button>'}).join('');
+  var opts='<option value="">+ Add a club</option>'+D.c.filter(function(c){return chosen.indexOf(c.i)<0})
+    .map(function(c){return '<option value="'+c.i+'">'+esc(c.n)+'</option>'}).join('');
+  pick.innerHTML=h+'<select aria-label="Add a club">'+opts+'</select>';
+}
+function esc(t){return String(t).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+pick.addEventListener('click',function(e){var b=e.target.closest('[data-x]');if(!b)return;
+  chosen=chosen.filter(function(i){return i!==b.getAttribute('data-x')});draw()});
+pick.addEventListener('change',function(e){if(e.target.value){chosen.push(e.target.value);draw()}});
+svg.addEventListener('click',function(e){var p=e.target.closest('[data-i]');if(!p)return;var i=p.getAttribute('data-i');
+  var c=D.c.find(function(z){return z.i===i});
+  if(chosen.indexOf(i)<0)chosen.push(i);
+  var pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;var q=pt.matrixTransform(svg.getScreenCTM().inverse());
+  var k=Math.max(0,Math.min(S-1,Math.round((q.x-PL)/((W-PL-PR)/Math.max(S-1,1)))));
+  tip.textContent=c.n+' · '+D.s[k]+': '+(c.v[k]==null?'not in this division':Math.round(c.v[k])+'% of points');
+  draw()});
+draw();
+if(window.matchMedia)matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+var rt=null;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150)});
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script><style>
 .lt-wrap{padding:18px 20px 6px;border-bottom:1px solid var(--border);scroll-margin-top:66px}
 .lt-wrap>*{max-width:820px;margin-left:auto;margin-right:auto}
 .lt-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}

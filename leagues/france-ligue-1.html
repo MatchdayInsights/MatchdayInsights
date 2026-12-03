@@ -255,6 +255,97 @@ table.hist-table{min-width:0}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 <!-- /league-jump -->
 <div class="lh" id="strength"><h2>League strength over time</h2><p>The average rating of its clubs, month by month. 1,375 in Jan 2022, 1,371 now (<b style="color:var(--red)">-4</b>). Ranked #5 then and #5 now among the 73 leagues we have rated every month since Jan 2022.</p><svg viewBox="0 0 900 220" role="img" aria-label="Average club rating over time"><line class="gl" x1="56" x2="820" y1="194.0" y2="194.0"/><text class="ax" x="50" y="198.0" text-anchor="end">1,325</text><line class="gl" x1="56" x2="820" y1="134.0" y2="134.0"/><text class="ax" x="50" y="138.0" text-anchor="end">1,356</text><line class="gl" x1="56" x2="820" y1="74.0" y2="74.0"/><text class="ax" x="50" y="78.0" text-anchor="end">1,388</text><line class="gl" x1="56" x2="820" y1="14.0" y2="14.0"/><text class="ax" x="50" y="18.0" text-anchor="end">1,420</text><text class="ax" x="56.0" y="214" text-anchor="middle">2022</text><text class="ax" x="208.8" y="214" text-anchor="middle">2023</text><text class="ax" x="361.6" y="214" text-anchor="middle">2024</text><text class="ax" x="514.4" y="214" text-anchor="middle">2025</text><text class="ax" x="667.2" y="214" text-anchor="middle">2026</text><path class="ln" d="M56.0,99.0 L68.7,104.7 L81.5,90.7 L94.2,100.7 L106.9,110.5 L119.7,111.8 L132.4,121.1 L145.1,121.1 L157.9,131.6 L170.6,155.5 L183.3,157.8 L196.1,144.6 L208.8,144.6 L221.5,147.8 L234.3,163.1 L247.0,160.6 L259.7,175.2 L272.5,175.2 L285.2,114.8 L297.9,114.8 L310.7,121.8 L323.4,98.4 L336.1,78.3 L348.9,57.7 L361.6,58.1 L374.3,58.5 L387.1,56.8 L399.8,45.3 L412.5,32.8 L425.3,56.8 L438.0,71.3 L450.7,71.3 L463.5,74.5 L476.2,53.2 L488.9,34.7 L501.7,57.5 L514.4,54.7 L527.1,67.2 L539.9,82.0 L552.6,79.4 L565.3,80.7 L578.1,77.1 L590.8,54.1 L603.5,53.4 L616.3,71.3 L629.0,75.6 L641.7,59.6 L654.5,63.9 L667.2,72.8 L679.9,101.6 L692.7,100.3 L705.4,94.3 L718.1,75.4 L730.9,116.3 L743.6,74.9 L756.3,74.9 L769.1,73.7 L781.8,88.8 L794.5,104.7 L807.3,107.3 L820.0,107.3"/><circle class="pt" cx="820.0" cy="107.3" r="4"/><text class="pl" x="828.0" y="111.3">1,371</text></svg></div><style>
+.llc{padding:18px 32px 10px}
+.llc h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;
+  text-transform:uppercase;margin:0 0 4px;color:var(--text)}
+.llc p{font-size:13px;color:var(--text2);margin:0 0 10px;max-width:760px}
+.llc-pick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.llc-chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:4px 6px 4px 10px;
+  border-radius:999px;border:1px solid var(--border);background:var(--surface,transparent);color:var(--text);cursor:pointer}
+.llc-chip i{width:12px;height:3px;border-radius:2px;display:inline-block}
+.llc-chip b{font-weight:400;color:var(--text2);padding:0 4px}
+.llc select{font-size:12.5px;padding:5px 8px;border-radius:999px;border:1px solid var(--border);
+  background:var(--surface,transparent);color:var(--text)}
+.llc svg{width:100%;max-width:900px;height:auto;display:block;touch-action:pan-y}
+.llc .ax{fill:var(--muted);font-family:'JetBrains Mono',monospace;font-size:11px}
+.llc .gl{stroke:var(--border);stroke-width:1}
+.llc .tip{font-size:12px;color:var(--text2);min-height:18px;margin-top:4px}
+@media (max-width:640px){.llc{padding:14px 16px 6px}}
+</style><section class="llc" id="llc"><h2>Points won, season by season</h2><p>The share of the available points each club won in Ligue 1, every season since 2020-21. This season's top three are in colour - add any club to compare. A gap means the club was in another division that season. The dashed end is this season, still being played.</p><div class="llc-pick"></div><svg viewBox="0 0 900 300" role="img" aria-label="Points won by each club, season by season"></svg><div class="tip"></div><script type="application/json">{"s":["2020-21","2021-22","2022-23","2023-24","2024-25","2025-26","2026-27"],"c":[{"i":"85","n":"Paris Saint Germain","c":"#06518c","k":0,"v":[71.9,75.4,74.6,74.5,82.4,74.5,80.6],"top":true},{"i":"114","n":"Paris FC","c":"#110f38","k":0,"v":[null,null,null,null,null,43.1,63.9],"top":true},{"i":"81","n":"Marseille","c":"#0b66aa","k":0,"v":[52.6,62.3,64.0,49.0,63.7,57.8,58.3],"top":true},{"i":"106","n":"Stade Brestois 29","c":"#ed1a25","k":0,"v":[36.0,42.1,38.6,59.8,49.0,38.2,58.3],"top":false},{"i":"79","n":"Lille","c":"#29276e","k":0,"v":[72.8,48.2,58.8,57.8,58.8,59.8,58.3],"top":false},{"i":"80","n":"Lyon","c":"#043d88","k":0,"v":[66.7,54.4,54.4,52.0,55.9,58.8,55.6],"top":false},{"i":"84","n":"Nice","c":"#ad8b52","k":0,"v":[45.6,58.8,50.9,53.9,58.8,31.4,55.6],"top":false},{"i":"91","n":"Monaco","c":"#d9b13f","k":0,"v":[68.4,60.5,57.0,65.7,59.8,52.9,55.6],"top":false},{"i":"116","n":"Lens","c":"#f9d302","k":0,"v":[50.0,54.4,73.7,50.0,51.0,68.6,47.2],"top":false},{"i":"96","n":"Toulouse","c":"#3c2a54","k":0,"v":[null,null,42.1,42.2,41.2,44.4,47.2],"top":false},{"i":"94","n":"Rennes","c":"#e33227","k":0,"v":[50.9,57.9,59.6,45.1,40.2,57.8,47.2],"top":false},{"i":"97","n":"Lorient","c":"#f46f24","k":0,"v":[36.8,31.6,48.2,28.4,null,44.1,44.4],"top":false},{"i":"1298","n":"Le Mans","c":"#b00b18","k":0,"v":[null,null,null,null,null,null,38.9],"top":false},{"i":"95","n":"Strasbourg","c":"#0799d8","k":0,"v":[36.8,55.3,35.1,38.2,55.9,52.0,36.1],"top":false},{"i":"110","n":"Estac Troyes","c":"#0f6db0","k":0,"v":[null,33.3,21.1,null,null,null,30.6],"top":false},{"i":"108","n":"Auxerre","c":"#3a84be","k":0,"v":[null,null,30.7,null,41.2,33.3,30.6],"top":false},{"i":"77","n":"Angers","c":"#141414","k":1,"v":[38.6,36.0,15.8,null,35.3,35.3,22.2],"top":false},{"i":"111","n":"Le Havre","c":"#183360","k":0,"v":[null,null,null,31.4,33.3,34.3,5.6],"top":false}],"live":true}</script></section><script>
+(function(){
+var box=document.getElementById('llc'); if(!box) return;
+var D; try{D=JSON.parse(box.querySelector('script[type="application/json"]').textContent)}catch(e){return}
+var svg=box.querySelector('svg'), pick=box.querySelector('.llc-pick'), tip=box.querySelector('.tip');
+var W=900,H=300,PL=44,PR=34,PT=12,PB=26, S=D.s.length;
+// Drawn at the box's real width, so the labels stay 11px on a phone.
+function size(){W=Math.max(320,Math.min(900,Math.round(box.clientWidth||900)));H=W<600?250:300;PL=W<600?38:44;
+  svg.setAttribute('viewBox','0 0 '+W+' '+H)}
+var chosen=D.c.filter(function(c){return c.top}).map(function(c){return c.i});
+function dark(){var t=document.documentElement.getAttribute('data-theme');
+  return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function hex(c){var m=/^#(..)(..)(..)$/.exec(c||'');return m?[parseInt(m[1],16),parseInt(m[2],16),parseInt(m[3],16)]:null}
+function near(a,b){a=hex(a);b=hex(b);if(!a||!b)return false;
+  return Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1])+Math.abs(a[2]-b[2])<90}
+// Clubs with no crest colour get a clear one of their own (by place in the
+// list, so it never changes while you pick).
+var SPARE=['#257de0','#f47230','#00b894','#ee7fac','#6a4ce2','#f2a600'];
+function colour(c){ if(!c.c) return SPARE[D.c.indexOf(c)%SPARE.length];
+  if(c.k) return dark()?'#e6e8ee':'#141414'; return c.c }
+var lo=100,hi=0; D.c.forEach(function(c){c.v.forEach(function(v){if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}})});
+lo=Math.max(0,Math.floor((lo-5)/10)*10); hi=Math.min(100,Math.ceil((hi+5)/10)*10);
+function x(i){return PL+(S===1?0:i*(W-PL-PR)/(S-1))}
+function y(v){return PT+(hi-v)/(hi-lo)*(H-PT-PB)}
+function path(v,from,to){var d='',pen=false;for(var i=from;i<=to;i++){if(v[i]==null){pen=false;continue}
+  d+=(pen?'L':'M')+x(i).toFixed(1)+','+y(v[i]).toFixed(1);pen=true}return d}
+function draw(){
+  size();
+  var grey=dark()?'rgba(255,255,255,.14)':'rgba(0,0,0,.13)', s='';
+  for(var g=lo;g<=hi;g+=10){s+='<line class="gl" x1="'+PL+'" x2="'+(W-PR)+'" y1="'+y(g)+'" y2="'+y(g)+'"/>'+
+    '<text class="ax" x="'+(PL-6)+'" y="'+(y(g)+4)+'" text-anchor="end">'+g+'%</text>'}
+  var every=Math.ceil(S/Math.max(2,Math.floor((W-PL-PR)/62)));
+  D.s.forEach(function(l,i){ if((S-1-i)%every) return;
+    s+='<text class="ax" x="'+x(i)+'" y="'+(H-6)+'" text-anchor="'+(i===S-1?'end':i===0?'start':'middle')+'">'+l+'</text>'});
+  var used=[];
+  var order=D.c.filter(function(c){return chosen.indexOf(c.i)<0}).concat(chosen.map(function(i){return D.c.find(function(c){return c.i===i})}).filter(Boolean));
+  order.forEach(function(c){
+    var on=chosen.indexOf(c.i)>=0, col=on?colour(c):grey, w=on?3:1.5;
+    // Two chosen clubs of nearly the same colour: the later one is dashed.
+    var dash=on&&used.some(function(u){return near(u,col)})?' stroke-dasharray="7 5"':'';
+    if(on)used.push(col);
+    var last=S-1, solid=D.live?last-1:last;
+    s+='<path d="'+path(c.v,0,solid)+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-linejoin="round" stroke-linecap="round"'+dash+' data-i="'+c.i+'"/>';
+    if(D.live&&c.v[last]!=null&&c.v[last-1]!=null)
+      s+='<path d="M'+x(last-1)+','+y(c.v[last-1])+'L'+x(last)+','+y(c.v[last])+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" stroke-dasharray="3 4" opacity=".9"/>';
+    if(on) c.v.forEach(function(v,i){ if(v!=null) s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="3.5" fill="'+col+'"/>'});
+  });
+  // Invisible wide hit lines so a tap anywhere near a line picks it.
+  D.c.forEach(function(c){ s+='<path d="'+path(c.v,0,S-1)+'" fill="none" stroke="transparent" stroke-width="14" data-i="'+c.i+'" style="cursor:pointer"/>' });
+  svg.innerHTML=s; chips();
+}
+function chips(){
+  var h=chosen.map(function(i){var c=D.c.find(function(z){return z.i===i});if(!c)return'';
+    return '<button class="llc-chip" data-x="'+i+'"><i style="background:'+colour(c)+'"></i>'+esc(c.n)+'<b>×</b></button>'}).join('');
+  var opts='<option value="">+ Add a club</option>'+D.c.filter(function(c){return chosen.indexOf(c.i)<0})
+    .map(function(c){return '<option value="'+c.i+'">'+esc(c.n)+'</option>'}).join('');
+  pick.innerHTML=h+'<select aria-label="Add a club">'+opts+'</select>';
+}
+function esc(t){return String(t).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+pick.addEventListener('click',function(e){var b=e.target.closest('[data-x]');if(!b)return;
+  chosen=chosen.filter(function(i){return i!==b.getAttribute('data-x')});draw()});
+pick.addEventListener('change',function(e){if(e.target.value){chosen.push(e.target.value);draw()}});
+svg.addEventListener('click',function(e){var p=e.target.closest('[data-i]');if(!p)return;var i=p.getAttribute('data-i');
+  var c=D.c.find(function(z){return z.i===i});
+  if(chosen.indexOf(i)<0)chosen.push(i);
+  var pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;var q=pt.matrixTransform(svg.getScreenCTM().inverse());
+  var k=Math.max(0,Math.min(S-1,Math.round((q.x-PL)/((W-PL-PR)/Math.max(S-1,1)))));
+  tip.textContent=c.n+' · '+D.s[k]+': '+(c.v[k]==null?'not in this division':Math.round(c.v[k])+'% of points');
+  draw()});
+draw();
+if(window.matchMedia)matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+var rt=null;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150)});
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script><style>
 .lt-wrap{padding:18px 20px 6px;border-bottom:1px solid var(--border);scroll-margin-top:66px}
 .lt-wrap>*{max-width:820px;margin-left:auto;margin-right:auto}
 .lt-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
