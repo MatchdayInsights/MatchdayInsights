@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T21:24:22+00:00",
+  "generated": "2026-12-03T21:39:54+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -79097,7 +79097,7 @@
       "competition_type": "cup",
       "country": "Netherlands",
       "round": "Round of 32",
-      "status": "ET",
+      "status": "P",
       "home_team_id": "414",
       "home_team": "Roda",
       "home_slug": "roda",
