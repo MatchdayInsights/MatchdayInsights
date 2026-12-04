@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T23:03:27+00:00",
+  "generated": "2026-12-04T23:35:52+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -335,7 +335,7 @@
       "competition_type": "league",
       "country": "Paraguay",
       "round": "Clausura - 22",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "1174",
       "home_team": "Club Guarani",
       "home_slug": "club-guarani",
