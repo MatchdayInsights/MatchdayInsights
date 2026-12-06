@@ -545,3 +545,11 @@ html body main.cb .club-header.cc{box-shadow:0 10px 30px -14px var(--club-line,v
 /* ...and in light mode their lines are real black (grey only in dark). */
 @media (prefers-color-scheme: light){html:not([data-theme="dark"]) main.cb.bk{--club-line:#141414}}
 html[data-theme="light"] main.cb.bk{--club-line:#141414}
+
+/* Next round on league pages (match_recap, Greg 2026-12): matches still to
+   play show the day in the middle and our favourite's chance by its name. */
+html body .rr + .rr { margin-top: 22px; }
+html body .rr-row.up .rr-s { font-weight: 500; font-size: 12px; color: var(--muted, #8a8f98); font-variant-numeric: normal; }
+html body .rr-row.up .rr-s a { color: inherit; }
+html body .rr-p { font-size: 11px; font-weight: 600; color: var(--green, #3dba5e); margin: 0 3px; }
+
