@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T00:04:07+00:00",
+  "generated": "2026-12-06T00:36:33+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -304,29 +304,6 @@
   ],
   "fixtures": [
     {
-      "fixture_id": "1645288",
-      "date": "2026-12-05T21:30:00+00:00",
-      "competition": "Eerste Divisie",
-      "competition_type": "league",
-      "country": "Suriname",
-      "round": "Group Stage",
-      "status": "NS",
-      "home_team_id": "12217",
-      "home_team": "PVV",
-      "home_slug": "pvv",
-      "home_rank": 3378,
-      "home_elo": 463.4,
-      "away_team_id": "23429",
-      "away_team": "Flora",
-      "away_slug": "flora",
-      "away_rank": 3299,
-      "away_elo": 548.3,
-      "p_home": 0.3268,
-      "p_draw": 0.293,
-      "p_away": 0.3802,
-      "expected_score": 0.4733
-    },
-    {
       "fixture_id": "1653636",
       "pg": "deportivo-cali-vs-america-de-cali-2026-12-05",
       "date": "2026-12-05T21:45:00+00:00",
@@ -380,7 +357,7 @@
       "competition_type": "league",
       "country": "Panama",
       "round": "Apertura - Play Offs",
-      "status": "1H",
+      "status": "2H",
       "home_team_id": "2883",
       "home_team": "Plaza Amador",
       "home_slug": "plaza-amador",
