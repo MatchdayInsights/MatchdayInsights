@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T00:36:33+00:00",
+  "generated": "2026-12-06T01:04:05+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -303,30 +303,6 @@
     }
   ],
   "fixtures": [
-    {
-      "fixture_id": "1653636",
-      "pg": "deportivo-cali-vs-america-de-cali-2026-12-05",
-      "date": "2026-12-05T21:45:00+00:00",
-      "competition": "Primera A",
-      "competition_type": "league",
-      "country": "Colombia",
-      "round": "Clausura - Quadrangular - 5",
-      "status": "NS",
-      "home_team_id": "1127",
-      "home_team": "Deportivo Cali",
-      "home_slug": "deportivo-cali",
-      "home_rank": 618,
-      "home_elo": 1057.0,
-      "away_team_id": "1138",
-      "away_team": "America de Cali",
-      "away_slug": "america-de-cali",
-      "away_rank": 386,
-      "away_elo": 1133.8,
-      "p_home": 0.3341,
-      "p_draw": 0.2949,
-      "p_away": 0.371,
-      "expected_score": 0.4815
-    },
     {
       "fixture_id": "1647139",
       "date": "2026-12-05T22:30:00+00:00",
