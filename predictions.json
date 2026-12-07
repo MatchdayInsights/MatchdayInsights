@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T22:33:56+00:00",
+  "generated": "2026-12-07T23:03:40+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 13",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "6407",
       "home_team": "Molynes United",
       "home_slug": "molynes-united",
