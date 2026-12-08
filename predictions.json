@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T23:33:49+00:00",
+  "generated": "2026-12-08T00:04:11+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -356,7 +356,7 @@
       "competition_type": "league",
       "country": "Bolivia",
       "round": "Apertura - 29",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3701",
       "home_team": "Blooming",
       "home_slug": "blooming",
@@ -379,7 +379,7 @@
       "competition_type": "league",
       "country": "Bolivia",
       "round": "Apertura - 29",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3706",
       "home_team": "Nacional Potosí",
       "home_slug": "nacional-potosi",
@@ -402,7 +402,7 @@
       "competition_type": "league",
       "country": "Bolivia",
       "round": "Apertura - 29",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "15702",
       "home_team": "Independiente Petrolero",
       "home_slug": "independiente-petrolero",
