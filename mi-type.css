@@ -553,3 +553,20 @@ html body .rr-row.up .rr-s { font-weight: 500; font-size: 12px; color: var(--mut
 html body .rr-row.up .rr-s a { color: inherit; }
 html body .rr-p { font-size: 11px; font-weight: 600; color: var(--green, #3dba5e); margin: 0 3px; }
 
+
+/* Live chances + how they moved (app_kit/live-odds.js; Greg, 2026-12). */
+.lo{margin:0 0 16px;padding:12px 14px;border:1px solid rgba(127,127,127,.22);border-radius:12px}
+.lo-h{font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--muted,#8a8f98);margin:0 0 8px;display:flex;justify-content:space-between}
+.lo-h span{color:#e5484d}
+.lo-bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:rgba(127,127,127,.2)}
+.lo-bar i{display:block;height:100%;transition:width .6s}
+.lo-bar .h,.lo-c circle.h{background:#3dba5e;fill:#3dba5e}.lo-bar .d{background:#8a8f98}.lo-bar .a,.lo-c circle.a{background:#e5484d;fill:#e5484d}
+.lo-n{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.lo-n b{font-weight:600}.lo-n .h{color:#3dba5e}.lo-n .a{color:#e5484d;text-align:right}.lo-n span{color:var(--muted,#8a8f98)}
+.lo-c{width:100%;height:120px;display:block}
+.lo-c path{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+.lo-c path.h{stroke:#3dba5e}.lo-c path.a{stroke:#e5484d}.lo-c path.d{stroke:#8a8f98;stroke-dasharray:4 3}
+.lo-c .ht{stroke:rgba(127,127,127,.35);stroke-dasharray:2 3;vector-effect:non-scaling-stroke}
+.lo-c .rc{fill:#e5484d}
+.lo-k{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:var(--muted,#8a8f98);margin-top:6px}
+.lo-k .h{color:#3dba5e}.lo-k .a{color:#e5484d}.lo-k .m{flex-basis:100%}

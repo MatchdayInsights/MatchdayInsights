@@ -230,6 +230,10 @@
   if (document.getElementById("tab-m")) {
     var mp = document.createElement("script"); mp.src = "/match-plus.js"; document.head.appendChild(mp);
   }
+  // Match pages: live chances and how they moved (live_odds.py; Greg, 2026-12).
+  if (window.MI_LP && document.getElementById("tab-m")) {
+    var lo = document.createElement("script"); lo.src = "/live-odds.js"; document.head.appendChild(lo);
+  }
   // A way to our track record from the odds, for app users too - the app
   // hides the Rankings intro that links it (Greg, 2026-11).
   if (/\/predictions\//.test(location.pathname)) {
