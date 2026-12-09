@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T00:03:05+00:00",
+  "generated": "2026-12-09T00:32:43+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "competition_type": "league",
       "country": "Peru",
       "round": "Final",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "2540",
       "home_team": "Universitario",
       "home_slug": "universitario",
