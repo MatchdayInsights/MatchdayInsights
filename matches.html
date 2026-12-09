@@ -141,7 +141,7 @@ a.nm:hover{color:var(--green)}
 .mid{text-align:center}
 .sc{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:900;color:var(--text);letter-spacing:1px;font-variant-numeric:tabular-nums}
 .sc.live{color:var(--text)}
-.rk .up{color:var(--green)}.rk .dn{color:var(--red)}
+.rk .rk-up{color:var(--green)}.rk .rk-dn{color:var(--red)}
 .mid .x{display:block;font-family:'JetBrains Mono',monospace;font-size:8px;color:var(--muted);letter-spacing:.5px;margin-top:1px}
 .mid .x.lv{color:var(--red);font-weight:600}
 .dl.est{font-style:italic;opacity:.9}.rk.lvr{color:var(--red,#e5484d)}
@@ -432,7 +432,7 @@ function side(c,cls,lost){
   // moved, no rating change (Greg, 2026-12: "It's a little busy" - he picked
   // "A" from a mock-up; the change is on the match page and Rankings).
   const mv=c.est&&c.lr&&c.r?c.r-c.lr:0;
-  const rk=c.est&&c.lr?`<span class="rk" title="World rank if it ends like this">#${c.lr}${mv?` <span class="${mv>0?'up':'dn'}">${mv>0?'&#9650;':'&#9660;'}${Math.abs(mv)}</span>`:''}</span>`
+  const rk=c.est&&c.lr?`<span class="rk" title="World rank if it ends like this">#${c.lr}${mv?` <span class="${mv>0?'rk-up':'rk-dn'}">${mv>0?'&#9650;':'&#9660;'}${Math.abs(mv)}</span>`:''}</span>`
           :c.r?`<span class="rk">#${c.r}</span>`:'';
   const d=(c.d!==undefined&&!c.est)?`<span class="dl ${c.d>=0?'p':'n'}${c.est?' est':''}"${c.est?' title="If it ends like this"':''}>${c.d>=0?'+':''}${c.d.toFixed(1)}</span>`:'';
   const cr=c.i?`<img class="crest" src="crests/${esc(c.i)}.png" alt="" loading="lazy" onerror="this.remove()">`
