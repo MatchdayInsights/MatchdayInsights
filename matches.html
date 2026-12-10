@@ -458,7 +458,7 @@ function row(m){
     }
   }
   if(m.up){const who=m.up[0]==='h'?m.h.n:m.a.n;extra=`<div class="up">UPSET &middot; ${esc(who)} had a ${m.up[1]}% chance</div>`;}
-  if(m.new&&!extra)extra=`<div class="up" style="color:var(--muted)">Just finished &middot; ratings update shortly</div>`;
+  // No "Just finished · ratings update shortly" line under finished results (Greg, 2026-12: "I'd like the message removed").
   // National teams carry "nt:<slug>", the id they're followed by (Greg, 2026-11).
   const hi=m.h.i||(m.h.nt?'nt:'+m.h.nt:''), ai=m.a.i||(m.a.nt?'nt:'+m.a.nt:'');
   const pg=(m.pg?` data-pg="${esc(m.pg)}"`:'')+(hi?` data-hi="${esc(hi)}"`:'')+(ai?` data-ai="${esc(ai)}"`:'');
