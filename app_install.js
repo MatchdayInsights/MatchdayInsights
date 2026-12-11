@@ -18,9 +18,17 @@
     if (!first && PART[w]) return w;
     return w.split("-").map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join("-");
   }
+  // HTML codes from the API ("O&apos;Nien" -> "O'Nien"), as names.py (Greg, 2026-12).
+  function unent(s) {
+    return String(s).replace(/&(#x?[0-9a-f]+|apos|quot|amp|lt|gt);/gi, function (m, c) {
+      c = c.toLowerCase();
+      if (c[0] === "#") return String.fromCharCode(c[1] === "x" ? parseInt(c.slice(2), 16) : parseInt(c.slice(1), 10));
+      return { apos: "'", quot: '"', amp: "&", lt: "<", gt: ">" }[c];
+    });
+  }
   function clean(n) {
     if (typeof n !== "string" || !n.trim()) return n;
-    var s = demoji(n).replace(/[·•‧・_]+/g, " ").replace(/\s+/g, " ").trim();
+    var s = demoji(unent(unent(n))).replace(/[·•‧・_]+/g, " ").replace(/\s+/g, " ").trim();
     return s.split(" ").map(function (w, i) { return cap(w, i === 0); }).join(" ");
   }
   function surname(full) {
