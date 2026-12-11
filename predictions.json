@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:11:47+00:00",
+  "generated": "2026-12-11T23:33:52+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -354,7 +354,7 @@
       "competition_type": "league",
       "country": "Bolivia",
       "round": "Apertura - 30",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3637",
       "home_team": "Aurora",
       "home_slug": "aurora-bol",
@@ -377,7 +377,7 @@
       "competition_type": "league",
       "country": "Bolivia",
       "round": "Apertura - 30",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3711",
       "home_team": "The Strongest",
       "home_slug": "the-strongest",
