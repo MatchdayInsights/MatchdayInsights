@@ -52,10 +52,16 @@
 /* Phone held upright: rank (move under it), club, rating (change under it) -
    the whole row on screen. The full table when turned sideways. */
 .m-mv,.m-chg{display:none}
+/* Move / Change cover the same days for every club - since the start of the
+   last matchday (Greg, 2026-12). Phones: the date sits over the change. */
+.th-since{display:none}
 @media(max-width:640px){
   .table-wrap table{min-width:0}
   .table-wrap th[data-col="rank_change"],.table-wrap .td-move,.table-wrap thead th:nth-child(4),
   .table-wrap .td-result,.table-wrap th[data-col="elo_change"],.table-wrap .td-change{display:none}
+  .table-wrap th[data-col="elo"]{position:relative}
+  .table-wrap thead th{padding-bottom:18px}
+  .table-wrap .th-since{display:block;position:absolute;right:6px;bottom:4px;font-size:10px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted);white-space:nowrap}
   .table-wrap th{padding:8px 6px}.table-wrap td{padding:9px 6px}
   .table-wrap .td-rank,.table-wrap .td-rank.local{width:46px;text-align:center}
   .table-wrap .td-club{max-width:none}
@@ -222,7 +228,7 @@ th .rank-in{display:block;font-size:8px;letter-spacing:1px;margin-top:3px;white-
     <div class="nav-sub">Global Club Rankings</div>
   </a>
   <div class="header-right"><a href="/my.html" class="ig-link mi-my">My clubs</a>
-    <span class="update-chip">&#x2B21; Updated December 10, 2026</span>
+    <span class="update-chip">&#x2B21; Updated December 11, 2026</span>
     <a href="index.html" class="ig-link">Rankings</a>
     <a href="matches.html" class="ig-link">Matches</a>
     <a href="predictions.html" class="ig-link">Predictions</a>
@@ -245,7 +251,7 @@ you beat them, who beat them, who beat Barcelona.</p>
  background:var(--bg,#0d0f14);color:var(--text,#dde0ec);font:15px Inter,system-ui,sans-serif">
 <div id="dg-s" style="margin-top:6px"></div></div>
 <div id="dg-out"></div>
-<p class="ws-note">2,881 of 3,165 ranked clubs have a chain: <b>32</b> 1 win away &middot; <b>206</b> 2 wins away &middot; <b>641</b> 3 wins away &middot; <b>747</b> 4 wins away &middot; <b>307</b> 5 wins away &middot; <b>78</b> 6 wins away &middot; <b>123</b> 7 wins away &middot; <b>151</b> 8 wins away &middot; <b>193</b> 9 wins away &middot; <b>166</b> 10 wins away &middot; <b>118</b> 11 wins away &middot; <b>57</b> 12 wins away &middot; <b>52</b> 13 wins away &middot; <b>8</b> 14 wins away &middot; <b>2</b> 15 wins away.
+<p class="ws-note">2,882 of 3,165 ranked clubs have a chain: <b>32</b> 1 win away &middot; <b>206</b> 2 wins away &middot; <b>641</b> 3 wins away &middot; <b>747</b> 4 wins away &middot; <b>307</b> 5 wins away &middot; <b>78</b> 6 wins away &middot; <b>123</b> 7 wins away &middot; <b>151</b> 8 wins away &middot; <b>193</b> 9 wins away &middot; <b>166</b> 10 wins away &middot; <b>118</b> 11 wins away &middot; <b>58</b> 12 wins away &middot; <b>52</b> 13 wins away &middot; <b>8</b> 14 wins away &middot; <b>2</b> 15 wins away.
 Wins since 2021 against clubs in our ranking count; draws and penalty shoot-outs don't.
 The #1 changes, so chains do too.</p>
 </div>
