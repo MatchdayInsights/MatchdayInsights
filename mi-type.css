@@ -219,10 +219,10 @@ html[data-theme="light"] body select.filter-select, html[data-theme="light"] bod
   html body .table-wrap tr:has(> td.td-rank > .m-mv) .elo-cell { flex-wrap: wrap !important; row-gap: 2px !important; }
   html body .table-wrap tr:has(> td.td-rank > .m-mv) .elo-cell > :not(.row-lr) { white-space: nowrap; }
   html body .table-wrap:has(td.td-rank > .m-mv) thead th:last-child { padding-right: 16px !important; }
-  /* The heading sits over the rating, not the change: 16px edge + 38px
-     change slot + 8px gap (Greg, 2026-11: "Elos not lining up" - th:last-
-     child was the hidden Change heading, so "Elo" sat at the screen edge). */
-  html body .table-wrap:has(td.td-rank > .m-mv) thead th[data-col="elo"] { text-align: right !important; padding-right: 62px !important; }
+  /* The heading ("Rating · since 8 Dec", one line) covers the rating and the
+     change, so it ends at the row's right edge like they do (Greg, 2026-12:
+     "off center"; it used to sit over the rating alone, 62px in). */
+  html body .table-wrap:has(td.td-rank > .m-mv) thead th[data-col="elo"] { text-align: right !important; padding-right: 16px !important; }
   html body .table-wrap tr:has(> td.td-rank > .m-mv) .row-lr { flex: 0 0 100%; order: 9; margin-top: 0; text-align: right; white-space: normal; font-size: 10px; line-height: 1.25; }
   html body .table-wrap tr:has(> td.td-rank > .m-mv) .elo-number { font-size: 12.5px !important; font-weight: 600 !important; }
   html body .table-wrap tr:has(> td.td-rank > .m-mv) .m-chg { display: block !important; flex: none; width: 38px; text-align: right; }

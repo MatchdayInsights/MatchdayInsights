@@ -241,9 +241,9 @@ function mdiRenderChart(svgId, selectId, captionId, tooltipId, dates, values, op
     if(!r||e.target.closest('a,button,select')) return;
     location.href='../predictions/'+r.getAttribute('data-pg')+'.html';
   });
-  var src=main.getAttribute('data-data'), tid=main.getAttribute('data-tid'); if(!src) return;
+  var src=main.getAttribute('data-data'), tid=main.getAttribute('data-tid');
   var P=null;
-  function data(){ if(!P) P=fetch(src).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}); return P; }
+  function data(){ if(!src) return Promise.resolve(null); if(!P) P=fetch(src).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}); return P; }
   function e(v){return String(v==null?'':v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function rows(t){
     var out=t.n?'<tr class="note"><td colspan="10">'+e(t.n)+'</td></tr>':'';
@@ -269,9 +269,28 @@ function mdiRenderChart(svgId, selectId, captionId, tooltipId, dates, values, op
       data().then(function(d){ var c=d&&d[p[1]]&&d[p[1]][k]; if(c&&cs.value===k) cb.innerHTML=c; });
     });
   });
-  var sel=document.getElementById('table-select-'+tid), body=document.getElementById('table-body-'+tid);
+  var sel=document.getElementById('table-select-'+tid), body=document.getElementById('table-body-'+tid), fresh={};
   if(sel&&body) sel.addEventListener('change',function(){
     var k=sel.value;
+    if(fresh[k]){ body.innerHTML=rows(fresh[k]); return; }
     data().then(function(d){ var t=d&&d.t&&d.t[k]; if(t&&sel.value===k) body.innerHTML=rows(t); });
   });
+  // The league table as it is now, from tables_now/ (written at every
+  // update) - so it's current even when this page wasn't rebuilt (Greg,
+  // 2026-12). Never goes backwards: only a table with as many games played.
+  var dk=sel&&sel.value, m=dk&&/^league:(\d+):(\d+):/.exec(dk);
+  if(m&&body) fetch('../tables_now/'+m[2]+'_'+m[1]+'.json?t='+Math.floor(Date.now()/300000))
+    .then(function(r){return r.ok?r.json():null;}).then(function(d){
+      if(!d||!d.g) return;
+      var label=(sel.options[sel.selectedIndex]||{}).text||'', g=null;
+      d.g.forEach(function(x){ if(x.r.some(function(r){return String(r[11])===tid;}) && (!g||label.indexOf(x.name)>-1)) g=x; });
+      if(!g) return;
+      var had=0, now=0;
+      Array.prototype.forEach.call(body.querySelectorAll('tr:not(.note)'),function(tr){ var c=tr.children[2]; had+=+(c&&c.textContent)||0; });
+      g.r.forEach(function(r){ now+=+r[3]||0; });
+      if(now<had) return;
+      var t={n:g.n,r:g.r.map(function(r){ var me=String(r[11])===tid; return r.slice(0,2).concat([me?'':r[2]],r.slice(3,11),[me?1:0]); })};
+      fresh[dk]=t;
+      if(sel.value===dk) body.innerHTML=rows(t);
+    }).catch(function(){});
 })();
