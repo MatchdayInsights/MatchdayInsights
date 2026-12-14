@@ -321,6 +321,15 @@ function withLive(m){
     if(x){const h=LRT.club[x.home],a=LRT.club[x.away];
       o.h={...m.h,d:x.dh,est:1,lr:h&&h.rank};o.a={...m.a,d:x.da,est:1,lr:a&&a.rank};}}
   else if(DONE_ST.has(st)&&m.st!=='ft'){o.st='ft';o.sc=[hg,ag];if(st!=='FT')o.x=st==='PEN'?'pens':'aet';o.new=1;}
+  // Over but not rated by an update yet: the change and rank it brings,
+  // shown like a rated result - it used to show nothing until the next
+  // update (Greg, 2026-12: "Why isn't it showing the plus whatever").
+  // live_ratings.js only counts a match the page's ratings don't include
+  // yet, so it's never added twice; the update's own numbers replace it.
+  if(DONE_ST.has(st)&&m.h.d===undefined&&m.a.d===undefined){
+    const x=LRT&&LRT.matches[String(m.id)];
+    if(x&&!x.live){const h=LRT.club[x.home],a=LRT.club[x.away];
+      o.h={...o.h,d:x.dh,fin:1,lr:h&&h.rank};o.a={...o.a,d:x.da,fin:1,lr:a&&a.rank};}}
   return o;
 }
 async function pollLive(){
@@ -433,6 +442,7 @@ function side(c,cls,lost){
   // "A" from a mock-up; the change is on the match page and Rankings).
   const mv=c.est&&c.lr&&c.r?c.r-c.lr:0;
   const rk=c.est&&c.lr?`<span class="rk" title="World rank if it ends like this">#${c.lr}${mv?` <span class="${mv>0?'rk-up':'rk-dn'}">${mv>0?'&#9650;':'&#9660;'}${Math.abs(mv)}</span>`:''}</span>`
+          :c.fin&&c.lr?`<span class="rk" title="After this result - confirmed at the next update">#${c.lr}</span>`
           :c.r?`<span class="rk">#${c.r}</span>`:'';
   const d=(c.d!==undefined&&!c.est)?`<span class="dl ${c.d>=0?'p':'n'}${c.est?' est':''}"${c.est?' title="If it ends like this"':''}>${c.d>=0?'+':''}${c.d.toFixed(1)}</span>`:'';
   const cr=c.i?`<img class="crest" src="crests/${esc(c.i)}.png" alt="" loading="lazy" onerror="this.remove()">`
