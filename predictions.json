@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:34:48+00:00",
+  "generated": "2026-12-15T00:05:12+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -301,29 +301,6 @@
   ],
   "fixtures": [
     {
-      "fixture_id": "1576559",
-      "date": "2026-12-14T20:45:00+00:00",
-      "competition": "Segunda Liga",
-      "competition_type": "league",
-      "country": "Portugal",
-      "round": "Regular Season - 14",
-      "status": "INT",
-      "home_team_id": "223",
-      "home_team": "Chaves",
-      "home_slug": "chaves",
-      "home_rank": 890,
-      "home_elo": 983.1,
-      "away_team_id": "243",
-      "away_team": "FC Porto B",
-      "away_slug": "fc-porto-b",
-      "away_rank": 1085,
-      "away_elo": 940.9,
-      "p_home": 0.4675,
-      "p_draw": 0.2709,
-      "p_away": 0.2617,
-      "expected_score": 0.6029
-    },
-    {
       "fixture_id": "1650030",
       "date": "2026-12-14T23:00:00+00:00",
       "competition": "Premier Division",
@@ -355,7 +332,7 @@
       "neutral": "neither club's ground",
       "country": "Chile",
       "round": "Final",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "2994",
       "home_team": "U. Catolica",
       "home_slug": "u-catolica",
