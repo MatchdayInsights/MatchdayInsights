@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:06:47+00:00",
+  "generated": "2026-12-15T15:33:51+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -400,7 +400,7 @@
       "competition_type": "league",
       "country": "Angola",
       "round": "Regular Season - 15",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "4921",
       "home_team": "Bravos do Maquis FC",
       "home_slug": "bravos-do-maquis-fc",
@@ -448,7 +448,7 @@
       "competition_type": "league",
       "country": "Egypt",
       "round": "Regular Season - 11",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "1574",
       "home_team": "El Gouna FC",
       "home_slug": "el-gouna-fc",
