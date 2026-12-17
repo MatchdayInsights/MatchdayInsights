@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:05:24+00:00",
+  "generated": "2026-12-17T19:32:49+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -309,7 +309,7 @@
       "competition_type": "cup",
       "country": "Spain",
       "round": "Round of 32",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "724",
       "home_team": "Cadiz",
       "home_slug": "cadiz",
@@ -333,7 +333,7 @@
       "competition_type": "cup",
       "country": "Spain",
       "round": "Round of 32",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "8157",
       "home_team": "FC Andorra",
       "home_slug": "fc-andorra",
@@ -381,7 +381,7 @@
       "competition_type": "cup",
       "country": "Portugal",
       "round": "Round of 16",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "4662",
       "home_team": "União de Leiria",
       "home_slug": "uniao-de-leiria",
