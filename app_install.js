@@ -488,3 +488,19 @@ document.addEventListener("click", function (e) {
   window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fit, 200); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
+
+/* The Players tab took Compare's place in the menu (Greg, 2026-12). Pages
+   built before still say Compare Clubs until their next rebuild: swap the
+   menu link here (the club page's own Compare button stays). */
+(function () {
+  function swap() {
+    var a = document.querySelectorAll('.site-nav .header-right a.ig-link[href$="compare.html"]');
+    for (var i = 0; i < a.length; i++) {
+      var h = a[i].getAttribute("href");
+      a[i].setAttribute("href", h.replace(/compare\.html$/, "players.html"));
+      a[i].textContent = "Players";
+      a[i].classList.toggle("on", /\/players\.html$/.test(location.pathname));
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", swap); else swap();
+})();
