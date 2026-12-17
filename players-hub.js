@@ -3,7 +3,7 @@
    page. The list (players_index.json) is only fetched once someone filters or
    searches - the page itself already shows the world's top 100. */
 (function () {
-  var D = null, loading = null, st = {p: '', lg: ''};
+  var D = null, loading = null, st = {p: '', lg: '', nt: ''};
   var ABBR = 5, TOP = 100;
   function load() {
     if (D) return Promise.resolve(D);
@@ -39,7 +39,7 @@
   function draw() {
     load().then(function (d) {
       var list = d.p.filter(function (r) {
-        return r[4] && r[5] && (!st.p || r[3] === st.p) && (!st.lg || r[7] === st.lg);
+        return r[4] && r[5] && (!st.p || r[3] === st.p) && (!st.lg || r[7] === st.lg) && (!st.nt || r[9] === st.nt);
       });
       var b = document.getElementById('ph-b'), n = document.getElementById('ph-n');
       b.innerHTML = list.slice(0, TOP).map(function (r, i) { return row(i + 1, r); }).join('') ||
@@ -55,13 +55,13 @@
     load().then(function (d) {
       var words = q.split(' '), out = [];
       for (var i = 0; i < d.p.length && out.length < 20; i++) {
-        var r = d.p[i], c = d.c[r[2]] || [''], hay = plain(r[1]) + ' ' + plain(c[0]);
+        var r = d.p[i], c = d.c[r[2]] || [''], hay = plain(r[1]) + ' ' + plain(c[0]) + ' ' + plain(r[9]);
         if (words.every(function (w) { return hay.indexOf(w) !== -1; })) out.push(r);
       }
       res.innerHTML = out.length ? out.map(function (r) {
         var c = d.c[r[2]] || [''], chip = r[4] ? "<span class='pr-chip" + (r[5] ? '' : ' pv') + "' style='background:" + tier(r[4]) + "'>" + r[4] + '</span>' : '';
         return "<li><a href='players/" + esc(r[0]) + ".html'>" + photo(r[0], 'ph-i') + "<span class='nm'><b>" + esc(r[1]) +
-          '</b><small>' + esc([c[0], r[3], d.l[r[7]]].filter(Boolean).join(' · ')) + '</small></span>' + chip + '</a></li>';
+          '</b><small>' + esc([c[0], r[3], r[9]].filter(Boolean).join(' · ')) + '</small></span>' + chip + '</a></li>';
       }).join('') : "<li class='none'>No player found.</li>";
     }).catch(function () { res.innerHTML = "<li class='none'>Couldn't load the list - try again.</li>"; });
   }
@@ -76,6 +76,8 @@
       draw();
     });
     if (lg) lg.addEventListener('change', function () { st.lg = lg.value; draw(); });
+    var nt = document.getElementById('ph-nt');
+    if (nt) nt.addEventListener('change', function () { st.nt = nt.value; draw(); });
     if (q) {
       var t;
       q.addEventListener('focus', function () { load().catch(function () {}); });
