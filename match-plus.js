@@ -111,7 +111,7 @@
     ".mp-tb .dot{width:9px;height:9px;border-radius:50%;flex:none}.mp-tb b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
     ".mp-tb span.fm{color:rgba(255,255,255,.65);font-weight:600}" +
     ".mp-tb .rt{margin-left:auto;font-size:13px;font-weight:800;border-radius:6px;padding:2px 7px;background:#fff}" +
-    ".mp-tb .tv{display:none}.mp-pw[data-m=r] .mp-tb .tv.v-r,.mp-pw[data-m=n] .mp-tb .tv.v-n,.mp-pw[data-m=c] .mp-tb .tv.v-c,.mp-pw[data-m=k] .mp-tb .tv.v-k{display:inline-block}" +
+    ".mp-tb .tv{display:none}.mp-pw[data-m=o] .mp-tb .tv.v-o,.mp-pw[data-m=r] .mp-tb .tv.v-r,.mp-pw[data-m=n] .mp-tb .tv.v-n,.mp-pw[data-m=c] .mp-tb .tv.v-c,.mp-pw[data-m=k] .mp-tb .tv.v-k{display:inline-block}" +
     ".mp-tb .rt.cav{background:#fff;color:#1f6b45;white-space:nowrap}.mp-tb .rt.cav small{font-size:10.5px;font-weight:600;color:#5f6b75}" +
     // A gap under the view buttons, so they don't touch the team bar (Greg, 2026-11).
     ".mp-vw{display:flex;gap:4px;padding:10px 10px 10px;background:#1f6b45}" +
@@ -133,7 +133,7 @@
     ".mp-pl .ch{display:none;position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);z-index:2;background:#fff;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.35);font-size:11.5px;font-weight:800;line-height:1;padding:3px 5px;white-space:nowrap;color:#26313a}" +
     ".mp-pl .ch img{display:block;width:18px;height:18px;object-fit:contain}.mp-pl .ch.fl{padding:3px}.mp-pl .ch.fl img{width:20px;height:15px;object-fit:cover;border-radius:2px}" +
     ".mp-pl .ch.cr{padding:2px}" +
-    ".mp-pw[data-m=r] .v-r,.mp-pw[data-m=c] .v-c,.mp-pw[data-m=k] .v-k,.mp-pw[data-m=n] .v-n{display:block}" +
+    ".mp-pw[data-m=o] .v-o,.mp-pw[data-m=r] .v-r,.mp-pw[data-m=c] .v-c,.mp-pw[data-m=k] .v-k,.mp-pw[data-m=n] .v-n{display:block}" +
     ".mp-pl .so{position:absolute;top:-8px;left:-12px;z-index:2;display:flex;align-items:center;gap:1px;background:rgba(15,25,20,.78);color:#fff;font-size:10.5px;font-weight:700;border-radius:6px;padding:2px 4px 2px 2px;line-height:1}" +
     ".mp-pl .so svg{width:11px;height:11px}" +
     ".mp-pl .br{position:absolute;top:-6px;right:-10px;display:flex;gap:2px;z-index:2}.mp-pl .br .bi{width:17px;height:17px;display:block}" +
@@ -174,6 +174,8 @@
     ".r6,.q6,.mp-pl .ch.q6,.mp-tb .rt.q6{background:#f2b705;color:#1d2329}" +
     ".r5,.q5,.mp-pl .ch.q5,.mp-tb .rt.q5{background:#dc3b3b;color:#fff}" +
     ".mp-pl .ch.v-r{box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(0,0,0,.35)}" +
+    ".og,.mp-pl .ch.og,.mp-tb .rt.og{background:#d9a93f;color:#14171c}.os,.mp-pl .ch.os,.mp-tb .rt.os{background:#c3c8d0;color:#14171c}" +
+    ".ob,.mp-pl .ch.ob,.mp-tb .rt.ob{background:#b07a4f;color:#fff}" +
     ".mp-tm{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);max-width:520px;margin:10px auto 0}" +
     ".mp-tm b{color:var(--text)}" +
     ".mp-hidexi .lus ol{display:none}.mp-hidexi .lus .bn{margin-top:2px}" +
@@ -282,9 +284,10 @@
   }
   function who(side, r) {
     var W = window.MI_WHO, id = W && pid(side, r), v = id && W.p && W.p[id];
-    if (!v) return null;
+    var o = id && W.o && W.o[id] != null ? W.o[id] : null;   // our player rating (Greg, 2026-12)
+    if (!v) return o == null ? null : {cid: "", club: "", crank: null, celo: null, nat: "", flag: "", nrank: null, ovr: o};
     var c = v[0] && W.c && W.c[v[0]], n = v[1] && W.n && W.n[v[1]];
-    return {cid: v[0], club: c ? c[0] : "", crank: c ? c[1] : null, celo: c && typeof c[3] === "number" ? c[3] : null, nat: v[1] || "", flag: n ? n[0] : "", nrank: n ? n[1] : null};
+    return {cid: v[0], club: c ? c[0] : "", crank: c ? c[1] : null, celo: c && typeof c[3] === "number" ? c[3] : null, nat: v[1] || "", flag: n ? n[0] : "", nrank: n ? n[1] : null, ovr: o};
   }
   function avg(xi) {
     var r = xi.map(function (x) { return +x[5] || 0; }).filter(function (v) { return v > 0; });
@@ -308,8 +311,11 @@
      clubs the players come from ... an apples to apples comparison").
      A starter whose club we can't rate counts at MI_WHO.x, an estimate
      (the club at the 90th percentile of our ranking); "2 est." says how many. */
-  function bar(side, t, ca) {
+  // Our rating's tier colours (gold 80+, silver 70+, bronze) - as on the player pages.
+  function ovrCls(v) { return v >= 80 ? "og" : v >= 70 ? "os" : "ob"; }
+  function bar(side, t, ca, oa) {
     var a = avg(t.xi), nm = side === "h" ? H : A, pills = "";
+    if (oa && oa.n >= 5) { var oo = Math.round(oa.sum / oa.n); pills += '<span class="rt tv v-o ' + ovrCls(oo) + '">Avg ' + oo + "</span>"; }
     if (a) pills += '<span class="rt tv v-r v-n ' + rateCls(a).replace("r", "q") + '">' + a.toFixed(1) + "</span>";
     if (ca && ca.n) {
       var e = ca.sum / ca.n, rk = rankOf(e), est = ca.est ? '<small> &middot; ' + ca.est + " est.</small>" : "";
@@ -323,7 +329,7 @@
     var lu = d.lu || {};
     var ok = function (s) { var t = lu[s]; return t && t.xi && t.xi.length >= 7 && t.xi.every(function (r) { return r[3] && /^\d+:\d+$/.test(r[3]); }); };
     if (!ok("h") && !ok("a")) return "";
-    var mk = marks(d), out = "", have = {c: 0, k: 0, n: 0}, deepest = 4, cavg = {};
+    var mk = marks(d), out = "", have = {c: 0, k: 0, n: 0, o: 0}, deepest = 4, cavg = {}, oavg = {};
     ["h", "a"].forEach(function (s) {
       if (!ok(s)) return;
       var xi = lu[s].xi, rows = {};
@@ -350,6 +356,11 @@
             if (ce == null) { ce = window.MI_WHO.x; cv.est++; }
             cv.sum += ce; cv.n++;
           }
+          if (w && w.ovr != null) {
+            have.o++;
+            var ov = oavg[s] = oavg[s] || {sum: 0, n: 0}; ov.sum += w.ovr; ov.n++;
+            badges += '<span class="ch v-o ' + ovrCls(w.ovr) + '">' + esc(w.ovr) + "</span>";
+          }
           if (w && w.cid) {
             have.c++; badges += '<span class="ch cr v-c"><img src="../crests/' + esc(w.cid) + '.png" alt="" loading="lazy" onerror="this.remove()"></span>';
             lines += '<span class="wl v-c">' + esc(w.club) + "</span>";
@@ -374,7 +385,7 @@
         });
       });
     });
-    var views = NATIONAL ? [["r", "Rating"], ["c", "Club"], ["k", "Club rank"]] : [["r", "Rating"], ["n", "Nation"]];
+    var views = NATIONAL ? [["r", "Rating"], ["o", "Overall"], ["c", "Club"], ["k", "Club rank"]] : [["r", "Rating"], ["o", "Overall"], ["n", "Nation"]];
     views = views.filter(function (v) { return v[0] === "r" || have[v[0]] >= 5; });
     if (!views.some(function (v) { return v[0] === MODE; })) MODE = "r";
     var tabs = views.length > 1 ? '<div class="mp-vw" role="tablist">' + views.map(function (v) {
@@ -386,8 +397,8 @@
     var tall = deepest >= 5 ? ' style="aspect-ratio:68/' + Math.round(150 * (deepest - 1) / 3) + '"' : "";
     var pl = '<span class="ln half"></span><span class="ln cc"></span><span class="ln bx t"></span><span class="ln bx b"></span>' +
       '<span class="ln gx t"></span><span class="ln gx b"></span>';
-    return '<div class="mp-pw" data-m="' + MODE + '">' + tabs + (ok("h") ? bar("h", lu.h, cavg.h) : "") + '<div class="mp-pitch"' + tall + '>' + pl + out + "</div>" +
-      (ok("a") ? bar("a", lu.a, cavg.a) : "") + "</div>";
+    return '<div class="mp-pw" data-m="' + MODE + '">' + tabs + (ok("h") ? bar("h", lu.h, cavg.h, oavg.h) : "") + '<div class="mp-pitch"' + tall + '>' + pl + out + "</div>" +
+      (ok("a") ? bar("a", lu.a, cavg.a, oavg.a) : "") + "</div>";
   }
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest(".mp-vw button"); if (!b) return;
