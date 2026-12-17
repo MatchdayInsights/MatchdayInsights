@@ -27,12 +27,17 @@
     return i ? "<img class='" + cls + "' src='https://media.api-sports.io/football/players/" + i +
       ".png' alt='' loading='lazy' onerror='this.remove()'>" : '';
   }
+  // The player's flag (Greg, 2026-12), r[10] = flag-icons code.
+  function flag(r) {
+    return r[10] ? "<img class='pl-fl' src='https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/4x3/" + esc(r[10]) +
+      ".svg' alt='' title='" + esc(r[9] || '') + "' loading='lazy' onerror='this.remove()'>" : '';
+  }
   function row(k, r) {
     var c = D.c[r[2]] || ['', ''], club = "<img src='crests/" + esc(r[2]) + ".png' alt='' loading='lazy' onerror='this.remove()'>" +
       (c[1] ? "<a href='clubs/" + esc(c[1]) + ".html'>" + esc(c[0]) + '</a>' : esc(c[0]));
     var s = '';
     for (var j = 0; j < ABBR; j++) s += "<td class='o'>" + (r[6] && r[6].length ? r[6][j] : '-') + '</td>';
-    return '<tr><td>' + k + "</td><td class='l'><a class='ph' href='players/" + esc(r[0]) + ".html'>" + photo(r[0], 'ph-i') +
+    return '<tr><td>' + k + "</td><td class='l'><a class='ph' href='players/" + esc(r[0]) + ".html'>" + photo(r[0], 'ph-i') + flag(r) +
       '<span>' + esc(r[1]) + "</span></a></td><td class='l cl'>" + club + "</td><td class='b'><span class='pr-chip' style='background:" +
       tier(r[4]) + "'>" + r[4] + '</span></td><td>' + esc(r[3]) + '</td>' + s + "<td class='o'>" + Number(r[8]).toLocaleString() + '</td></tr>';
   }
@@ -60,7 +65,7 @@
       }
       res.innerHTML = out.length ? out.map(function (r) {
         var c = d.c[r[2]] || [''], chip = r[4] ? "<span class='pr-chip" + (r[5] ? '' : ' pv') + "' style='background:" + tier(r[4]) + "'>" + r[4] + '</span>' : '';
-        return "<li><a href='players/" + esc(r[0]) + ".html'>" + photo(r[0], 'ph-i') + "<span class='nm'><b>" + esc(r[1]) +
+        return "<li><a href='players/" + esc(r[0]) + ".html'>" + photo(r[0], 'ph-i') + "<span class='nm'><b>" + flag(r) + esc(r[1]) +
           '</b><small>' + esc([c[0], r[3], r[9]].filter(Boolean).join(' · ')) + '</small></span>' + chip + '</a></li>';
       }).join('') : "<li class='none'>No player found.</li>";
     }).catch(function () { res.innerHTML = "<li class='none'>Couldn't load the list - try again.</li>"; });
