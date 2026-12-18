@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T14:29:22+00:00",
+  "generated": "2026-12-18T14:43:06+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -846,7 +846,7 @@
       "competition_type": "league",
       "country": "Kuwait",
       "round": "Regular Season - 5",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "3537",
       "home_team": "Al Qadsia",
       "home_slug": "al-qadsia",
@@ -869,7 +869,7 @@
       "competition_type": "league",
       "country": "Angola",
       "round": "Regular Season - 14",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "28229",
       "home_team": "FC Luanda",
       "home_slug": "fc-luanda",
@@ -45524,6 +45524,29 @@
       "p_draw": 0.266,
       "p_away": 0.4838,
       "expected_score": 0.3832
+    },
+    {
+      "fixture_id": "1650315",
+      "date": "2027-01-08T14:30:00+00:00",
+      "competition": "Stars League",
+      "competition_type": "league",
+      "country": "Qatar",
+      "round": "Regular Season - 13",
+      "status": "NS",
+      "home_team_id": "2916",
+      "home_team": "Al Shamal",
+      "home_slug": "al-shamal",
+      "home_rank": 632,
+      "home_elo": 1050.0,
+      "away_team_id": "2903",
+      "away_team": "Al-Gharafa",
+      "away_slug": "al-gharafa",
+      "away_rank": 1239,
+      "away_elo": 916.2,
+      "p_home": 0.5752,
+      "p_draw": 0.2348,
+      "p_away": 0.19,
+      "expected_score": 0.6926
     }
   ],
   "estimated": [
