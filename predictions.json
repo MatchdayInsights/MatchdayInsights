@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T23:03:01+00:00",
+  "generated": "2026-12-18T23:33:05+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 3",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "28733",
       "home_team": "QPCC",
       "home_slug": "qpcc",
@@ -331,7 +331,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 3",
-      "status": "1H",
+      "status": "NS",
       "home_team_id": "12564",
       "home_team": "La Horquetta Rangers",
       "home_slug": "la-horquetta-rangers",
@@ -354,7 +354,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 3",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "25276",
       "home_team": "Phoenix",
       "home_slug": "phoenix",
