@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T03:03:03+00:00",
+  "generated": "2026-12-19T03:32:44+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "neutral": "other country",
       "country": "USA",
       "round": "Final",
-      "status": "1H",
+      "status": "2H",
       "home_team_id": "1603",
       "home_team": "Vancouver Whitecaps",
       "home_slug": "vancouver-whitecaps",
@@ -381,7 +381,7 @@
       "competition_type": "league",
       "country": "Japan",
       "round": "Regular Season - 20",
-      "status": "NS",
+      "status": "PST",
       "home_team_id": "302",
       "home_team": "Kyoto Sanga",
       "home_slug": "kyoto-sanga",
