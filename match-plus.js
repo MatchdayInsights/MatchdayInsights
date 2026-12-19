@@ -502,12 +502,49 @@
     });
   }
 
+  // Event names as the line-up spells them (Greg, 2026-12: the scorers said
+  // "Raphael Dias Belloli" under "Player of the match: Raphinha"; the
+  // assist "Rodrigo Hernandez Cascante" for Rodri). The API's events carry
+  // the full legal name. The scorer is matched by id; a name with no id
+  // (assists, subs off) by a line-up name of that side that starts one of
+  // its words ("Rodri" - "Rodrigo"), only when exactly one player fits.
+  function lineupNames(d) {
+    var lu = d.lu || {}, byId = {}, bySide = {h: [], a: []};
+    ["h", "a"].forEach(function (sd) {
+      var t = lu[sd] || {};
+      (t.xi || []).concat(t.bn || []).forEach(function (r) {
+        if (!r || !r[1]) return;
+        if (r[4] != null) byId[String(r[4])] = r[1];
+        bySide[sd].push(r[1]);
+      });
+    });
+    var fold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+    function guess(side, nm) {
+      if (!nm) return nm;
+      var list = bySide[side] || [], f = fold(nm);
+      if (list.some(function (n) { return fold(n) === f; })) return nm;
+      var words = f.split(/[\s.-]+/).filter(Boolean), hits = [];
+      list.forEach(function (n) {
+        var k = fold(n);
+        if (k.indexOf(" ") < 0 && k.length >= 4 && words.some(function (w) { return w.indexOf(k) === 0; })) hits.push(n);
+      });
+      return hits.length === 1 ? hits[0] : nm;
+    }
+    (d.ev || []).forEach(function (e) {
+      if (!e) return;
+      if (e[6] != null && byId[String(e[6])]) e[4] = byId[String(e[6])];
+      else if (e[4] && e[3] !== "og") e[4] = guess(e[2], e[4]);
+      if (e[5]) e[5] = guess(e[2], e[5]);
+    });
+  }
+
   var f = window.MIRenderMatch;
   if (typeof f === "function") {
     // Names tidied first (window.MIFixNames, app_install.js), then the page's
     // own drawing, then ours - live updates too (live.js calls this).
     window.MIRenderMatch = function (d, live) {
       if (d && window.MIFixNames) try { window.MIFixNames(d); } catch (e) {}
+      if (d) try { lineupNames(d); } catch (e) {}
       CUR = d || CUR;
       var r = f.apply(this, arguments); try { decorate(d); } catch (e) {} try { linkEvents(); } catch (e) {} return r;
     };

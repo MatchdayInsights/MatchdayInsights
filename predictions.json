@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:03:42+00:00",
+  "generated": "2026-12-19T23:33:49+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -356,7 +356,7 @@
       "neutral": "final",
       "country": "Argentina",
       "round": "Final",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "435",
       "home_team": "River Plate",
       "home_slug": "river-plate",
@@ -380,7 +380,7 @@
       "competition_type": "cup",
       "country": "Colombia",
       "round": "Final",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "1136",
       "home_team": "Once Caldas",
       "home_slug": "once-caldas",

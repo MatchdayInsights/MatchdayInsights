@@ -33,8 +33,11 @@
     var r = left(m, et);
     var mh = Math.pow(RED_OWN, rh) * Math.pow(RED_OPP, ra), ma = Math.pow(RED_OWN, ra) * Math.pow(RED_OPP, rh);
     var c = chances(LP[0] * r * mh, LP[1] * r * ma, gh, ga), sh = Math.min(1, r);
-    var o = [Math.max(.001, c[0] + (LP[2] - K0[0]) * sh), Math.max(.001, c[1] + (LP[3] - K0[1]) * sh),
-             Math.max(.001, c[2] + (LP[4] - K0[2]) * sh)];
+    // The kick-off gap as a ratio, not added on, so a draw stays above an
+    // away win when it's the closer result (Greg, 2026-12) - as live_odds.py.
+    var o = [0, 1, 2].map(function (i) {
+      return Math.max(1e-9, c[i]) * Math.pow(Math.max(.001, LP[2 + i]) / Math.max(1e-9, K0[i]), sh);
+    });
     var s = o[0] + o[1] + o[2]; return [o[0] / s, o[1] / s, o[2] / s];
   }
   function names() {
