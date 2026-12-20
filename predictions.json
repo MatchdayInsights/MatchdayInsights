@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T22:36:30+00:00",
+  "generated": "2026-12-20T23:35:12+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -301,29 +301,6 @@
   ],
   "fixtures": [
     {
-      "fixture_id": "1659613",
-      "date": "2026-12-20T20:00:00+00:00",
-      "competition": "Premier League",
-      "competition_type": "league",
-      "country": "Jamaica",
-      "round": "Regular Season - 14",
-      "status": "NS",
-      "home_team_id": "22606",
-      "home_team": "Treasure Beach",
-      "home_slug": "treasure-beach",
-      "home_rank": 3165,
-      "home_elo": 608.8,
-      "away_team_id": "6407",
-      "away_team": "Molynes United",
-      "away_slug": "molynes-united",
-      "away_rank": 2976,
-      "away_elo": 664.8,
-      "p_home": 0.3535,
-      "p_draw": 0.2983,
-      "p_away": 0.3482,
-      "expected_score": 0.5026
-    },
-    {
       "fixture_id": "1650033",
       "date": "2026-12-20T21:00:00+00:00",
       "competition": "Premier Division",
@@ -399,7 +376,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 14",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "3447",
       "home_team": "Waterhouse",
       "home_slug": "waterhouse",
