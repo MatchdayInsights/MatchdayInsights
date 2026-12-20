@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T03:03:49+00:00",
+  "generated": "2026-12-20T03:33:30+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -331,7 +331,7 @@
       "competition_type": "league",
       "country": "El-Salvador",
       "round": "Apertura - Play Offs",
-      "status": "2H",
+      "status": "BT",
       "home_team_id": "4302",
       "home_team": "FAS",
       "home_slug": "fas",
@@ -355,7 +355,7 @@
       "competition_type": "league",
       "country": "Costa-Rica",
       "round": "Apertura - Final",
-      "status": "TBD",
+      "status": "PST",
       "home_team_id": "820",
       "home_team": "CS Cartagines",
       "home_slug": "cs-cartagines",
