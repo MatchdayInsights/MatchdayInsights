@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T23:03:25+00:00",
+  "generated": "2026-12-21T23:33:36+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 14",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "20597",
       "home_team": "Chapelton",
       "home_slug": "chapelton",
@@ -1065,6 +1065,30 @@
       "p_draw": 0.2559,
       "p_away": 0.5153,
       "expected_score": 0.3567
+    },
+    {
+      "fixture_id": "1653308",
+      "pg": "al-hilal-omdurman-ii-vs-al-rabita-alsaleem-2026-12-21",
+      "date": "2026-12-22T16:00:00+00:00",
+      "competition": "Sudani Premier League",
+      "competition_type": "league",
+      "country": "Sudan",
+      "round": "Regular Season - 6",
+      "status": "NS",
+      "home_team_id": "27328",
+      "home_team": "Al-Hilal Omdurman II",
+      "home_slug": "al-hilal-omdurman-ii",
+      "home_rank": 444,
+      "home_elo": 1103.4,
+      "away_team_id": "28741",
+      "away_team": "Al Rabita Alsaleem",
+      "away_slug": "al-rabita-alsaleem",
+      "away_rank": 2405,
+      "away_elo": 758.2,
+      "p_home": 0.7815,
+      "p_draw": 0.142,
+      "p_away": 0.0765,
+      "expected_score": 0.8525
     },
     {
       "fixture_id": "1600405",
