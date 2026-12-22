@@ -773,13 +773,19 @@ html body .mc-nm small { font-size: 10.5px; }
 @media (min-width: 900px) {
   html body > .hero, html body > .featured, html body > .controls, html body > .table-wrap,
   html body > .pagination, html body > .lh, html body > .lt-wrap, html body > .ratings-h,
-  html body > .my-strip, html body > .site-footer {
+  html body > .my-strip, html body > .site-footer,
+  html body > #live-count {
     padding-left: max(24px, calc((100% - 1240px) / 2));
     padding-right: max(24px, calc((100% - 1240px) / 2));
   }
   html body > .lt-wrap > * { max-width: none; margin-left: 0; margin-right: 0; }
   html body .featured-row .fmatch { flex: 1 1 0; min-width: 210px; }
 }
+
+/* The "N results since the last update already counted" note above the
+   Rankings table sat at the window's left edge, half cut off, outside the
+   centred column (Greg, 2026-12: "realign this on the desktop version"). */
+@media (max-width: 899px) { html body > #live-count { padding: 0 16px; } }
 
 /* Wide screens: bigger ranking tables, and the Form column (Greg, 2026-10). */
 .td-form{white-space:nowrap}
