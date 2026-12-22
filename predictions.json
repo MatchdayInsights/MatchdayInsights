@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T02:03:31+00:00",
+  "generated": "2026-12-22T02:33:01+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -331,7 +331,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 14",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "3436",
       "home_team": "Arnett Gardens",
       "home_slug": "arnett-gardens",
