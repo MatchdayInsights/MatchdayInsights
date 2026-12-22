@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T22:03:00+00:00",
+  "generated": "2026-12-22T22:35:08+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Portugal",
       "round": "Regular Season - 15",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "228",
       "home_team": "Sporting CP",
       "home_slug": "sporting-cp",
