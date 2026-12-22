@@ -64,7 +64,7 @@
   </div>
 </nav>
 
-<main class="club-page" data-tid="28759">
+<main class="club-page" data-tid="28759" data-data="../club_data/colley-stars.json">
   <a class="back-to-rankings" href="../index.html">← See Full Rankings</a>
   <div class="club-header cc">
     <img class="club-crest" src="https://media.api-sports.io/football/teams/28759.png" alt="Colley Stars crest" onerror="if(this.src.indexOf('/crests/')<0){this.src='../crests/28759.png'}else{this.parentNode.classList.remove('cc');this.remove()}">
@@ -96,7 +96,7 @@
 #upcoming-panel,#form,#seasons,#playoffs,#league-table,#cups,#bracket,#charts,#nearby,#motw,#upcoming,#record{scroll-margin-top:calc(var(--navh,58px) + 64px)}
 .hub #motw,.hub #upcoming,.hub #record{scroll-margin-top:calc(var(--navh,58px) + 130px)}
 </style>
-<nav class="pg-jump" aria-label="On this page"><a href="#upcoming-panel">Upcoming</a><a href="#form">Form</a><a href="#seasons">Season by season</a><a href="#league-table">League table</a><a href="#nearby">Nearby in rankings</a></nav>
+<nav class="pg-jump" aria-label="On this page"><a href="#upcoming-panel">Upcoming</a><a href="#form">Form</a><a href="#seasons">Season by season</a><a href="#league-table">League table</a><a href="#charts">Rating &amp; rank charts</a><a href="#nearby">Nearby in rankings</a></nav>
 <script>(function(){function go(){var bar=document.querySelector('.pg-jump');if(!bar)return;
   var nav=document.querySelector('.site-nav');
   function navh(){var h=nav?nav.getBoundingClientRect().height:58,p=nav?getComputedStyle(nav).position:'';
@@ -244,6 +244,43 @@
     </div>
 
 
+
+    <div class="charts-grid">
+      <div class="chart-panel" id="charts">
+        <div class="chart-controls">
+          <div class="chart-title-text">Rating</div>
+          <select id="rating-select-28759" class="timeframe-select">
+            <option value="20">Last 20 updates</option>
+<option value="60" selected>Last 60 updates</option>
+<option value="100">Last 100 updates</option>
+<option value="200">Last 200 updates</option>
+<option value="all">All time</option>
+          </select>
+        </div>
+        <div class="chart-range-label" id="rating-caption-28759"></div>
+        <div class="chart-svg-wrap">
+          <div class="chart-tooltip" id="rating-tooltip-28759"></div>
+          <svg id="rating-svg-28759" viewBox="0 0 400 160" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rating trend" style="display:block"></svg>
+        </div>
+      </div>
+      <div class="chart-panel">
+        <div class="chart-controls">
+          <div class="chart-title-text">Ranking</div>
+          <select id="rank-select-28759" class="timeframe-select">
+            <option value="20">Last 20 updates</option>
+<option value="60" selected>Last 60 updates</option>
+<option value="100">Last 100 updates</option>
+<option value="200">Last 200 updates</option>
+<option value="all">All time</option>
+          </select>
+        </div>
+        <div class="chart-range-label" id="rank-caption-28759"></div>
+        <div class="chart-svg-wrap">
+          <div class="chart-tooltip" id="rank-tooltip-28759"></div>
+          <svg id="rank-svg-28759" viewBox="0 0 400 160" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ranking trend" style="display:block"></svg>
+        </div>
+      </div>
+    </div>
 
 
     <div class="section" id="nearby">
