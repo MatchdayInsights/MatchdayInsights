@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T03:03:00+00:00",
+  "generated": "2026-12-22T03:33:10+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -301,29 +301,6 @@
     }
   ],
   "fixtures": [
-    {
-      "fixture_id": "1647152",
-      "date": "2026-12-22T00:30:00+00:00",
-      "competition": "Division di Honor",
-      "competition_type": "league",
-      "country": "Aruba",
-      "round": "Regular Season - 9",
-      "status": "NS",
-      "home_team_id": "8238",
-      "home_team": "Estrella",
-      "home_slug": "estrella",
-      "home_rank": 3040,
-      "home_elo": 647.2,
-      "away_team_id": "8240",
-      "away_team": "RCA",
-      "away_slug": "rca",
-      "away_rank": 2608,
-      "away_elo": 727.7,
-      "p_home": 0.3308,
-      "p_draw": 0.294,
-      "p_away": 0.3752,
-      "expected_score": 0.4778
-    },
     {
       "fixture_id": "1622892",
       "date": "2026-12-22T08:30:00+00:00",
