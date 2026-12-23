@@ -222,6 +222,14 @@
   document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-star]")) resync(); }, true);
   if (MIPush.supported()) window.addEventListener("load", function () { MIPush.sync(); });
 
+  // The weekly email's sign-up box (newsletter.py, Greg, 2026-12): the
+  // homepage, club pages, day recaps, track record and press page only.
+  (function () {
+    var p = location.pathname;
+    if (p === "/" || /^\/(index|track-record|press|recap)\.html$/.test(p) || /^\/(clubs|recap)\//.test(p)) {
+      var nl = document.createElement("script"); nl.src = "/newsletter.js"; nl.defer = true; document.head.appendChild(nl);
+    }
+  })();
   // Matches page: "Top games" sorted Biggest / Time / League (Greg, 2026-11).
   if (document.getElementById("top-only")) {
     var ts = document.createElement("script"); ts.src = "/matches-top.js"; document.head.appendChild(ts);
