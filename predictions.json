@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T02:03:47+00:00",
+  "generated": "2026-12-23T02:32:49+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -442,29 +442,6 @@
       "p_draw": 0.1914,
       "p_away": 0.6801,
       "expected_score": 0.2242
-    },
-    {
-      "fixture_id": "1649621",
-      "date": "2026-12-23T11:30:00+00:00",
-      "competition": "Persian Gulf Pro League",
-      "competition_type": "league",
-      "country": "Iran",
-      "round": "Regular Season - 17",
-      "status": "NS",
-      "home_team_id": "2703",
-      "home_team": "Aluminium Arak",
-      "home_slug": "aluminium-arak",
-      "home_rank": 1304,
-      "home_elo": 905.0,
-      "away_team_id": "2737",
-      "away_team": "Tractor Sazi",
-      "away_slug": "tractor-sazi",
-      "away_rank": 855,
-      "away_elo": 992.3,
-      "p_home": 0.3246,
-      "p_draw": 0.2924,
-      "p_away": 0.383,
-      "expected_score": 0.4708
     },
     {
       "fixture_id": "1649620",
@@ -1235,6 +1212,29 @@
       "p_draw": 0.2417,
       "p_away": 0.202,
       "expected_score": 0.6772
+    },
+    {
+      "fixture_id": "1649621",
+      "date": "2026-12-23T13:30:00+00:00",
+      "competition": "Persian Gulf Pro League",
+      "competition_type": "league",
+      "country": "Iran",
+      "round": "Regular Season - 17",
+      "status": "NS",
+      "home_team_id": "2703",
+      "home_team": "Aluminium Arak",
+      "home_slug": "aluminium-arak",
+      "home_rank": 1304,
+      "home_elo": 905.0,
+      "away_team_id": "2737",
+      "away_team": "Tractor Sazi",
+      "away_slug": "tractor-sazi",
+      "away_rank": 855,
+      "away_elo": 992.3,
+      "p_home": 0.3246,
+      "p_draw": 0.2924,
+      "p_away": 0.383,
+      "expected_score": 0.4708
     },
     {
       "fixture_id": "1653311",
