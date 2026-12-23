@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:32:47+00:00",
+  "generated": "2026-12-23T21:02:59+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -309,7 +309,7 @@
       "competition_type": "league",
       "country": "Morocco",
       "round": "Regular Season - 11",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "969",
       "home_team": "FAR Rabat",
       "home_slug": "far-rabat",
@@ -332,7 +332,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 15",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3443",
       "home_team": "Portmore United",
       "home_slug": "portmore-united",
@@ -355,7 +355,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 15",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3445",
       "home_team": "Tivoli Gardens",
       "home_slug": "tivoli-gardens",
