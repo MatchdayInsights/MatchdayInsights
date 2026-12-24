@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T23:02:51+00:00",
+  "generated": "2026-12-24T00:33:00+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 15",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "3447",
       "home_team": "Waterhouse",
       "home_slug": "waterhouse",
@@ -635,7 +635,7 @@
       "competition_type": "league",
       "country": "Zambia",
       "round": "Regular Season - 14",
-      "status": "NS",
+      "status": "PST",
       "home_team_id": "5199",
       "home_team": "Green Buffaloes",
       "home_slug": "green-buffaloes",
@@ -1310,7 +1310,7 @@
     },
     {
       "fixture_id": "1659623",
-      "date": "2026-12-24T20:30:00+00:00",
+      "date": "2026-12-24T20:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
       "country": "Jamaica",
