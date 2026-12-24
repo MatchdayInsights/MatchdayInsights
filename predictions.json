@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T03:03:06+00:00",
+  "generated": "2026-12-24T03:33:51+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -309,7 +309,7 @@
       "competition_type": "league",
       "country": "Costa-Rica",
       "round": "Apertura - Final",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "822",
       "home_team": "LD Alajuelense",
       "home_slug": "ld-alajuelense",
