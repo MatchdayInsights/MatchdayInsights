@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:02:45+00:00",
+  "generated": "2026-12-24T01:33:00+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 15",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "3447",
       "home_team": "Waterhouse",
       "home_slug": "waterhouse",
