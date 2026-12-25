@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:04:12+00:00",
+  "generated": "2026-12-25T21:04:00+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "competition_type": "league",
       "country": "Mauritania",
       "round": "Regular Season - 12",
-      "status": "1H",
+      "status": "2H",
       "home_team_id": "20470",
       "home_team": "Gendrim",
       "home_slug": "gendrim",
@@ -40342,6 +40342,29 @@
       "p_draw": 0.2585,
       "p_away": 0.5075,
       "expected_score": 0.3632
+    },
+    {
+      "fixture_id": "1575600",
+      "date": "2027-01-15T20:15:00+00:00",
+      "competition": "Primeira Liga",
+      "competition_type": "league",
+      "country": "Portugal",
+      "round": "Regular Season - 18",
+      "status": "NS",
+      "home_team_id": "4724",
+      "home_team": "Alverca",
+      "home_slug": "alverca",
+      "home_rank": 259,
+      "home_elo": 1184.6,
+      "away_team_id": "212",
+      "away_team": "FC Porto",
+      "away_slug": "fc-porto",
+      "away_rank": 15,
+      "away_elo": 1583.8,
+      "p_home": 0.1026,
+      "p_draw": 0.1687,
+      "p_away": 0.7287,
+      "expected_score": 0.1869
     }
   ],
   "estimated": [
