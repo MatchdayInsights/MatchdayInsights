@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T23:41:02+00:00",
+  "generated": "2026-12-25T00:34:06+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -979,6 +979,30 @@
       "expected_score": 0.5987
     },
     {
+      "fixture_id": "1657502",
+      "pg": "kawkab-marrakech-vs-fus-rabat-2026-12-25",
+      "date": "2026-12-25T16:00:00+00:00",
+      "competition": "Botola Pro",
+      "competition_type": "league",
+      "country": "Morocco",
+      "round": "Regular Season - 12",
+      "status": "NS",
+      "home_team_id": "971",
+      "home_team": "Kawkab Marrakech",
+      "home_slug": "kawkab-marrakech",
+      "home_rank": 466,
+      "home_elo": 1098.3,
+      "away_team_id": "977",
+      "away_team": "FUS Rabat",
+      "away_slug": "fus-rabat",
+      "away_rank": 557,
+      "away_elo": 1071.3,
+      "p_home": 0.4494,
+      "p_draw": 0.276,
+      "p_away": 0.2746,
+      "expected_score": 0.5874
+    },
+    {
       "fixture_id": "1649331",
       "pg": "al-ahli-benghazi-vs-al-sadaqa-2026-12-25",
       "date": "2026-12-25T16:00:00+00:00",
@@ -1071,30 +1095,6 @@
       "p_draw": 0.2984,
       "p_away": 0.3489,
       "expected_score": 0.5019
-    },
-    {
-      "fixture_id": "1657502",
-      "pg": "kawkab-marrakech-vs-fus-rabat-2026-12-25",
-      "date": "2026-12-25T20:00:00+00:00",
-      "competition": "Botola Pro",
-      "competition_type": "league",
-      "country": "Morocco",
-      "round": "Regular Season - 12",
-      "status": "NS",
-      "home_team_id": "971",
-      "home_team": "Kawkab Marrakech",
-      "home_slug": "kawkab-marrakech",
-      "home_rank": 466,
-      "home_elo": 1098.3,
-      "away_team_id": "977",
-      "away_team": "FUS Rabat",
-      "away_slug": "fus-rabat",
-      "away_rank": 557,
-      "away_elo": 1071.3,
-      "p_home": 0.4494,
-      "p_draw": 0.276,
-      "p_away": 0.2746,
-      "expected_score": 0.5874
     },
     {
       "fixture_id": "1647355",
