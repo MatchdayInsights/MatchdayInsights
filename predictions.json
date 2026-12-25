@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:03:54+00:00",
+  "generated": "2026-12-25T18:33:49+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "competition_type": "cup",
       "country": "Oman",
       "round": "Quarter-finals",
-      "status": "ET",
+      "status": "P",
       "home_team_id": "2878",
       "home_team": "Al Nasr",
       "home_slug": "al-nasr-oma",
@@ -358,7 +358,7 @@
       "competition_type": "league",
       "country": "Algeria",
       "round": "Regular Season - 11",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "910",
       "home_team": "USM Alger",
       "home_slug": "usm-alger",
@@ -381,7 +381,7 @@
       "competition_type": "league",
       "country": "Mauritania",
       "round": "Regular Season - 12",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "17924",
       "home_team": "AC Douane",
       "home_slug": "ac-douane",
@@ -36549,6 +36549,7 @@
       "date": "2027-01-10T18:30:00+00:00",
       "competition": "Premier Division",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Gibraltar",
       "round": "Regular Season - 16",
       "status": "NS",
@@ -36562,10 +36563,10 @@
       "away_slug": "lions-gibraltar",
       "away_rank": 2940,
       "away_elo": 673.5,
-      "p_home": 0.2987,
-      "p_draw": 0.2846,
-      "p_away": 0.4167,
-      "expected_score": 0.441
+      "p_home": 0.2487,
+      "p_draw": 0.2653,
+      "p_away": 0.486,
+      "expected_score": 0.3813
     },
     {
       "fixture_id": "1622684",
