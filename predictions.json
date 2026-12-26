@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T00:34:57+00:00",
+  "generated": "2026-12-26T02:02:34+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -4951,6 +4951,30 @@
       "expected_score": 0.4941
     },
     {
+      "fixture_id": "1645918",
+      "pg": "colombe-vs-panthere-2026-12-27",
+      "date": "2026-12-27T15:00:00+00:00",
+      "competition": "Elite One",
+      "competition_type": "league",
+      "country": "Cameroon",
+      "round": "Regular Season - 11",
+      "status": "NS",
+      "home_team_id": "5400",
+      "home_team": "Colombe",
+      "home_slug": "colombe",
+      "home_rank": 708,
+      "home_elo": 1031.5,
+      "away_team_id": "5564",
+      "away_team": "Panthère",
+      "away_slug": "panthere",
+      "away_rank": 1315,
+      "away_elo": 902.7,
+      "p_home": 0.5695,
+      "p_draw": 0.2369,
+      "p_away": 0.1936,
+      "expected_score": 0.6879
+    },
+    {
       "fixture_id": "1645923",
       "date": "2026-12-27T15:00:00+00:00",
       "competition": "Elite One",
@@ -5555,30 +5579,6 @@
       "p_draw": 0.2911,
       "p_away": 0.3198,
       "expected_score": 0.5347
-    },
-    {
-      "fixture_id": "1645918",
-      "pg": "colombe-vs-panthere-2026-12-27",
-      "date": "2026-12-27T17:00:00+00:00",
-      "competition": "Elite One",
-      "competition_type": "league",
-      "country": "Cameroon",
-      "round": "Regular Season - 11",
-      "status": "NS",
-      "home_team_id": "5400",
-      "home_team": "Colombe",
-      "home_slug": "colombe",
-      "home_rank": 708,
-      "home_elo": 1031.5,
-      "away_team_id": "5564",
-      "away_team": "Panthère",
-      "away_slug": "panthere",
-      "away_rank": 1315,
-      "away_elo": 902.7,
-      "p_home": 0.5695,
-      "p_draw": 0.2369,
-      "p_away": 0.1936,
-      "expected_score": 0.6879
     },
     {
       "fixture_id": "1558719",
@@ -40342,6 +40342,29 @@
       "p_draw": 0.1687,
       "p_away": 0.7287,
       "expected_score": 0.1869
+    },
+    {
+      "fixture_id": "1657079",
+      "date": "2027-01-16T01:00:00+00:00",
+      "competition": "Liga MX",
+      "competition_type": "league",
+      "country": "Mexico",
+      "round": "Clausura - 2",
+      "status": "NS",
+      "home_team_id": "2288",
+      "home_team": "Necaxa",
+      "home_slug": "necaxa",
+      "home_rank": 1212,
+      "home_elo": 919.1,
+      "away_team_id": "2279",
+      "away_team": "Tigres UANL",
+      "away_slug": "tigres-uanl",
+      "away_rank": 657,
+      "away_elo": 1046.8,
+      "p_home": 0.2888,
+      "p_draw": 0.2813,
+      "p_away": 0.4299,
+      "expected_score": 0.4295
     }
   ],
   "estimated": [
