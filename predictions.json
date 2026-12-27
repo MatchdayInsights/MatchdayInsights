@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T04:34:13+00:00",
+  "generated": "2026-12-27T06:05:17+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -309,7 +309,7 @@
       "competition_type": "cup",
       "country": "Japan",
       "round": "Semi-finals",
-      "status": "1H",
+      "status": "2H",
       "home_team_id": "281",
       "home_team": "Kashiwa Reysol",
       "home_slug": "kashiwa-reysol",
@@ -7161,7 +7161,7 @@
       "competition_type": "league",
       "country": "Algeria",
       "round": "Regular Season - 15",
-      "status": "PST",
+      "status": "NS",
       "home_team_id": "911",
       "home_team": "CS Constantine",
       "home_slug": "cs-constantine",
@@ -44359,6 +44359,29 @@
       "p_draw": 0.2599,
       "p_away": 0.2369,
       "expected_score": 0.6332
+    },
+    {
+      "fixture_id": "1593749",
+      "date": "2027-01-17T06:00:00+00:00",
+      "competition": "A-League",
+      "competition_type": "league",
+      "country": "Australia",
+      "round": "Regular Season - 13",
+      "status": "NS",
+      "home_team_id": "948",
+      "home_team": "Adelaide United",
+      "home_slug": "adelaide-united",
+      "home_rank": 1929,
+      "home_elo": 819.2,
+      "away_team_id": "939",
+      "away_team": "Western Sydney Wanderers",
+      "away_slug": "western-sydney-wanderers",
+      "away_rank": 1588,
+      "away_elo": 863.1,
+      "p_home": 0.367,
+      "p_draw": 0.2957,
+      "p_away": 0.3373,
+      "expected_score": 0.5149
     }
   ],
   "estimated": [
