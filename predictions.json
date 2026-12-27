@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T23:03:04+00:00",
+  "generated": "2026-12-27T23:32:56+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -331,7 +331,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 4",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "8005",
       "home_team": "Central",
       "home_slug": "central",
