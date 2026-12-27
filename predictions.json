@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T22:35:05+00:00",
+  "generated": "2026-12-27T23:03:04+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -302,29 +302,6 @@
   ],
   "fixtures": [
     {
-      "fixture_id": "1644218",
-      "date": "2026-12-27T20:00:00+00:00",
-      "competition": "Premier Division",
-      "competition_type": "league",
-      "country": "Antigua-And-Barbuda",
-      "round": "Regular Season - 2",
-      "status": "PST",
-      "home_team_id": "22805",
-      "home_team": "Aston Villa",
-      "home_slug": "aston-villa",
-      "home_rank": 2826,
-      "home_elo": 693.8,
-      "away_team_id": "22794",
-      "away_team": "Green City",
-      "away_slug": "green-city",
-      "away_rank": 3014,
-      "away_elo": 654.1,
-      "p_home": 0.4645,
-      "p_draw": 0.2717,
-      "p_away": 0.2638,
-      "expected_score": 0.6004
-    },
-    {
       "fixture_id": "1649414",
       "date": "2026-12-27T22:00:00+00:00",
       "competition": "Premier Division",
@@ -354,7 +331,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 4",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "8005",
       "home_team": "Central",
       "home_slug": "central",
@@ -50521,6 +50498,29 @@
       "p_draw": 0.2452,
       "p_away": 0.2081,
       "expected_score": 0.6693
+    },
+    {
+      "fixture_id": "1657086",
+      "date": "2027-01-17T23:00:00+00:00",
+      "competition": "Liga MX",
+      "competition_type": "league",
+      "country": "Mexico",
+      "round": "Clausura - 2",
+      "status": "NS",
+      "home_team_id": "2285",
+      "home_team": "Santos Laguna",
+      "home_slug": "santos-laguna",
+      "home_rank": 804,
+      "home_elo": 1004.6,
+      "away_team_id": "2281",
+      "away_team": "Toluca",
+      "away_slug": "toluca",
+      "away_rank": 336,
+      "away_elo": 1151.8,
+      "p_home": 0.272,
+      "p_draw": 0.275,
+      "p_away": 0.453,
+      "expected_score": 0.4095
     }
   ],
   "estimated": [
