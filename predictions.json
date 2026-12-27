@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:36:13+00:00",
+  "generated": "2026-12-27T03:04:09+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -309,7 +309,7 @@
       "competition_type": "league",
       "country": "Costa-Rica",
       "round": "Apertura - Final",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "820",
       "home_team": "CS Cartagines",
       "home_slug": "cs-cartagines",
@@ -44360,6 +44360,29 @@
       "p_draw": 0.2529,
       "p_away": 0.2228,
       "expected_score": 0.6508
+    },
+    {
+      "fixture_id": "1657084",
+      "date": "2027-01-17T03:00:00+00:00",
+      "competition": "Liga MX",
+      "competition_type": "league",
+      "country": "Mexico",
+      "round": "Clausura - 2",
+      "status": "NS",
+      "home_team_id": "2295",
+      "home_team": "Cruz Azul",
+      "home_slug": "cruz-azul",
+      "home_rank": 241,
+      "home_elo": 1195.6,
+      "away_team_id": "2292",
+      "away_team": "CF Pachuca",
+      "away_slug": "cf-pachuca",
+      "away_rank": 399,
+      "away_elo": 1123.3,
+      "p_home": 0.5032,
+      "p_draw": 0.2599,
+      "p_away": 0.2369,
+      "expected_score": 0.6332
     }
   ],
   "estimated": [
