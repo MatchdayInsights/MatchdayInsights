@@ -368,8 +368,9 @@
           }
           if (w && w.nat) {
             have.n++;
-            badges += '<span class="ch fl v-n">' + (w.flag ? '<img src="' + FLAG + esc(w.flag) + '.svg" alt="" loading="lazy">' : esc(w.nat.slice(0, 3).toUpperCase())) + "</span>";
-            lines += '<span class="wl v-n">' + esc(w.nat) + (w.nrank ? " &middot; No. " + esc(w.nrank) : "") + "</span>";
+            // Flag only, no "Italy · No. 14" line under the name - the number read
+            // as the player's (Greg, 2026-12: "The flag is actually enough")
+            badges += '<span class="ch fl v-n" title="' + esc(w.nat) + '">' + (w.flag ? '<img src="' + FLAG + esc(w.flag) + '.svg" alt="' + esc(w.nat) + '" loading="lazy">' : esc(w.nat.slice(0, 3).toUpperCase())) + "</span>";
           }
           if (m.off) badges += '<span class="so">' + DOWN + esc(m.off) + "</span>";
           var bl = "";
