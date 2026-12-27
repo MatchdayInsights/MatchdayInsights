@@ -122,6 +122,8 @@
 .lg-t td.lg-res a{color:var(--text)}
 .lg-r{display:inline-block;width:16px;height:16px;line-height:16px;border-radius:4px;font-size:10px;font-weight:800;color:#fff;margin-right:4px;text-align:center}
 .lg-r.w{background:#22a052}.lg-r.d{background:#8a8f98}.lg-r.l{background:#dc3b3b}
+/* the loss chip's class "l" also matches .pl-t .l (left-align), so its L sat off centre (Greg, 2026-12) */
+.pl-t .lg-r.l{text-align:center}
 .lg-sub{color:#22a052;font-weight:800;margin-right:2px}
 .lg-rt{display:inline-block;min-width:30px;padding:2px 4px;border-radius:5px;font-weight:800;font-size:12px}
 .lg-rt.q8{background:#0a7d40;color:#fff}.lg-rt.q7{background:#22a052;color:#fff}.lg-rt.q6{background:#f2b705;color:#111}.lg-rt.q5{background:#dc3b3b;color:#fff}
