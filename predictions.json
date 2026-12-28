@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T21:34:24+00:00",
+  "generated": "2026-12-28T22:04:34+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -310,7 +310,7 @@
       "competition_type": "league",
       "country": "Portugal",
       "round": "Regular Season - 16",
-      "status": "1H",
+      "status": "2H",
       "home_team_id": "212",
       "home_team": "FC Porto",
       "home_slug": "fc-porto",
