@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:04:34+00:00",
+  "generated": "2026-12-28T23:34:09+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -309,7 +309,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 16",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "28416",
       "home_team": "Tru-Juice",
       "home_slug": "tru-juice",
