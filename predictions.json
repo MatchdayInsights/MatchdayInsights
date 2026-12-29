@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:04:25+00:00",
+  "generated": "2026-12-29T23:34:27+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 4",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "12561",
       "home_team": "Club Sando",
       "home_slug": "club-sando",
@@ -331,7 +331,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 4",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "12565",
       "home_team": "Morvant Caledonia United",
       "home_slug": "morvant-caledonia-united",
