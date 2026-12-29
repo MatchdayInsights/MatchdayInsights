@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:36:10+00:00",
+  "generated": "2026-12-29T01:04:38+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -3958,7 +3958,7 @@
       "competition_type": "league",
       "country": "Algeria",
       "round": "Regular Season - 15",
-      "status": "NS",
+      "status": "PST",
       "home_team_id": "911",
       "home_team": "CS Constantine",
       "home_slug": "cs-constantine",
