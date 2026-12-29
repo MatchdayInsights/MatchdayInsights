@@ -260,3 +260,7 @@ table.nt-mt tr.me td{background:rgba(61,186,94,.09)}
 /* Promotion / relegation play-offs under the bracket, apart from the road to
    the final (Greg, 2026-11: CONCACAF Nations League mixed them together). */
 .cp-side{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+
+/* Squad OVR chip (Greg, 2026-12) */
+.nt-ovr{display:inline-block;min-width:26px;padding:1px 5px;border-radius:6px;color:#14171c;font-weight:800;font-size:12px;text-align:center;font-variant-numeric:tabular-nums}
+.nt-note{font-size:12px;color:var(--muted);margin:6px 0 0}
