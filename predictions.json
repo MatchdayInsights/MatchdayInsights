@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T02:34:06+00:00",
+  "generated": "2026-12-29T03:05:12+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -302,29 +302,6 @@
     }
   ],
   "fixtures": [
-    {
-      "fixture_id": "1667176",
-      "date": "2026-12-29T01:00:00+00:00",
-      "competition": "Premier League",
-      "competition_type": "league",
-      "country": "Jamaica",
-      "round": "Regular Season - 16",
-      "status": "2H",
-      "home_team_id": "3436",
-      "home_team": "Arnett Gardens",
-      "home_slug": "arnett-gardens",
-      "home_rank": 2089,
-      "home_elo": 798.8,
-      "away_team_id": "3437",
-      "away_team": "Cavalier",
-      "away_slug": "cavalier",
-      "away_rank": 2589,
-      "away_elo": 729.6,
-      "p_home": 0.4996,
-      "p_draw": 0.2611,
-      "p_away": 0.2394,
-      "expected_score": 0.6301
-    },
     {
       "fixture_id": "1593730",
       "date": "2026-12-29T08:45:00+00:00",
