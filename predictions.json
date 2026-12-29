@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T16:14:43+00:00",
+  "generated": "2026-12-29T16:35:16+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -381,7 +381,7 @@
       "competition_type": "league",
       "country": "Oman",
       "round": "Regular Season - 12",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "7505",
       "home_team": "Bahla",
       "home_slug": "bahla",
@@ -33807,6 +33807,7 @@
       "date": "2027-01-14T16:30:00+00:00",
       "competition": "Pro League",
       "competition_type": "league",
+      "neutral": "other country",
       "country": "Saudi-Arabia",
       "round": "Regular Season - 19",
       "status": "NS",
@@ -33820,10 +33821,10 @@
       "away_slug": "al-fateh",
       "away_rank": 1064,
       "away_elo": 946.2,
-      "p_home": 0.6285,
-      "p_draw": 0.2137,
-      "p_away": 0.1578,
-      "expected_score": 0.7354
+      "p_home": 0.5627,
+      "p_draw": 0.2394,
+      "p_away": 0.1979,
+      "expected_score": 0.6824
     },
     {
       "fixture_id": "1650320",
