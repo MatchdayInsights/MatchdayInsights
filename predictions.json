@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T01:04:30+00:00",
+  "generated": "2026-12-30T01:39:38+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -308,7 +308,7 @@
       "competition_type": "league",
       "country": "Trinidad-And-Tobago",
       "round": "Regular Season - 4",
-      "status": "HT",
+      "status": "2H",
       "home_team_id": "12566",
       "home_team": "Point Fortin",
       "home_slug": "point-fortin",
