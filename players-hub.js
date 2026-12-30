@@ -20,7 +20,7 @@
     return String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
       .replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   }
-  function tier(v) { return v >= 80 ? '#d9a93f' : v >= 70 ? '#a9b0bc' : '#b07a4f'; }
+  function tier(v) { return v >= 90 ? '#b28cff' : v >= 80 ? '#d9a93f' : v >= 70 ? '#a9b0bc' : '#b07a4f'; }
   function pid(slug) { var m = /-(\d+)$/.exec(slug || ''); return m ? m[1] : ''; }
   function photo(slug, cls) {
     var i = pid(slug);

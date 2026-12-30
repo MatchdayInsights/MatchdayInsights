@@ -174,6 +174,7 @@
     ".r6,.q6,.mp-pl .ch.q6,.mp-tb .rt.q6{background:#f2b705;color:#1d2329}" +
     ".r5,.q5,.mp-pl .ch.q5,.mp-tb .rt.q5{background:#dc3b3b;color:#fff}" +
     ".mp-pl .ch.v-r{box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(0,0,0,.35)}" +
+    ".oe,.mp-pl .ch.oe,.mp-tb .rt.oe{background:#b28cff;color:#14171c}" +
     ".og,.mp-pl .ch.og,.mp-tb .rt.og{background:#d9a93f;color:#14171c}.os,.mp-pl .ch.os,.mp-tb .rt.os{background:#c3c8d0;color:#14171c}" +
     ".ob,.mp-pl .ch.ob,.mp-tb .rt.ob{background:#b07a4f;color:#fff}" +
     ".mp-tm{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);max-width:520px;margin:10px auto 0}" +
@@ -311,8 +312,8 @@
      clubs the players come from ... an apples to apples comparison").
      A starter whose club we can't rate counts at MI_WHO.x, an estimate
      (the club at the 90th percentile of our ranking); "2 est." says how many. */
-  // Our rating's tier colours (gold 80+, silver 70+, bronze) - as on the player pages.
-  function ovrCls(v) { return v >= 80 ? "og" : v >= 70 ? "os" : "ob"; }
+  // Our rating's tier colours (violet 90+ - Greg, 2026-12: "make it pop even more" - gold 80+, silver 70+, bronze) - as on the player pages.
+  function ovrCls(v) { return v >= 90 ? "oe" : v >= 80 ? "og" : v >= 70 ? "os" : "ob"; }
   function bar(side, t, ca, oa) {
     var a = avg(t.xi), nm = side === "h" ? H : A, pills = "";
     if (oa && oa.n >= 5) { var oo = Math.round(oa.sum / oa.n); pills += '<span class="rt tv v-o ' + ovrCls(oo) + '">Avg ' + oo + "</span>"; }

@@ -60,7 +60,7 @@
 /* Transfers */
 .pl-tr td.cl{white-space:normal}
 /* Our player rating, FIFA-style (Greg, 2026-12) - player page card, "Best
-   players" table, Squad tab OVR. Tier colour: gold 80+, silver 70+, bronze. */
+   players" table, Squad tab OVR. Tier colour: violet 90+, gold 80+, silver 70+, bronze. */
 .pr{position:relative;background:var(--surface2);border:1px solid var(--border2);border-radius:16px;overflow:hidden;margin:6px 0 4px}
 .pr-t{display:block;height:6px}
 .pr-top{display:flex;gap:18px;align-items:center;padding:16px 16px 14px}
