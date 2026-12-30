@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T02:35:28+00:00",
+  "generated": "2026-12-30T03:04:11+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -2587,6 +2587,29 @@
       "expected_score": 0.2826
     },
     {
+      "fixture_id": "1645742",
+      "date": "2027-01-01T12:00:00+00:00",
+      "competition": "Premier League",
+      "competition_type": "league",
+      "country": "Syria",
+      "round": "Regular Season - 12",
+      "status": "NS",
+      "home_team_id": "9117",
+      "home_team": "Tishreen",
+      "home_slug": "tishreen",
+      "home_rank": 2765,
+      "home_elo": 703.8,
+      "away_team_id": "8035",
+      "away_team": "Al Wahda",
+      "away_slug": "al-wahda",
+      "away_rank": 2438,
+      "away_elo": 752.8,
+      "p_home": 0.3613,
+      "p_draw": 0.2968,
+      "p_away": 0.3419,
+      "expected_score": 0.5097
+    },
+    {
       "fixture_id": "1563376",
       "pg": "millwall-vs-wolves-2027-01-01",
       "date": "2027-01-01T12:30:00+00:00",
@@ -2793,29 +2816,6 @@
       "p_draw": 0.2651,
       "p_away": 0.4867,
       "expected_score": 0.3807
-    },
-    {
-      "fixture_id": "1645742",
-      "date": "2027-01-01T13:00:00+00:00",
-      "competition": "Premier League",
-      "competition_type": "league",
-      "country": "Syria",
-      "round": "Regular Season - 12",
-      "status": "NS",
-      "home_team_id": "9117",
-      "home_team": "Tishreen",
-      "home_slug": "tishreen",
-      "home_rank": 2765,
-      "home_elo": 703.8,
-      "away_team_id": "8035",
-      "away_team": "Al Wahda",
-      "away_slug": "al-wahda",
-      "away_rank": 2438,
-      "away_elo": 752.8,
-      "p_home": 0.3613,
-      "p_draw": 0.2968,
-      "p_away": 0.3419,
-      "expected_score": 0.5097
     },
     {
       "fixture_id": "1645745",
