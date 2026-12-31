@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T00:34:10+00:00",
+  "generated": "2026-12-31T01:10:19+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -305,7 +305,7 @@
       "competition_type": "league",
       "country": "Jamaica",
       "round": "Regular Season - 17",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "3447",
       "home_team": "Waterhouse",
       "home_slug": "waterhouse",
@@ -52741,6 +52741,31 @@
       "expected_score": 0.7713,
       "unranked": "away",
       "unranked_source": "placeholder:BRA_t5:tier_unknown:static"
+    },
+    {
+      "fixture_id": "1646704",
+      "date": "2027-01-21T00:45:00+00:00",
+      "competition": "Cearense - 1",
+      "competition_type": "cup",
+      "country": "Brazil",
+      "round": "Regular Season - 5",
+      "status": "NS",
+      "home_team_id": "129",
+      "home_team": "Ceara",
+      "home_slug": "ceara",
+      "home_rank": 1390,
+      "home_elo": 891.2,
+      "away_team_id": "13090",
+      "away_team": "Maranguape",
+      "away_slug": null,
+      "away_rank": null,
+      "away_elo": 632.6,
+      "p_home": 0.7071,
+      "p_draw": 0.179,
+      "p_away": 0.1139,
+      "expected_score": 0.7966,
+      "unranked": "away",
+      "unranked_source": "placeholder:BRA_t5:tier_unknown:snapshot:2026"
     }
   ]
 }
