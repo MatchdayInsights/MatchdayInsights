@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T16:34:09+00:00",
+  "generated": "2026-12-31T17:04:08+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -376,7 +376,7 @@
       "competition_type": "league",
       "country": "Iraq",
       "round": "Regular Season - 19",
-      "status": "1H",
+      "status": "HT",
       "home_team_id": "11074",
       "home_team": "Naft Maysan",
       "home_slug": "naft-maysan",
@@ -39153,6 +39153,7 @@
       "date": "2027-01-16T17:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Malta",
       "round": "Second Stage - Main - 18",
       "status": "NS",
@@ -39166,16 +39167,17 @@
       "away_slug": "birzebbuga",
       "away_rank": 2760,
       "away_elo": 705.0,
-      "p_home": 0.6702,
-      "p_draw": 0.1959,
-      "p_away": 0.134,
-      "expected_score": 0.7681
+      "p_home": 0.6076,
+      "p_draw": 0.2222,
+      "p_away": 0.1702,
+      "expected_score": 0.7187
     },
     {
       "fixture_id": "1659332",
       "date": "2027-01-16T17:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Malta",
       "round": "Second Stage - Main - 18",
       "status": "NS",
@@ -39189,16 +39191,17 @@
       "away_slug": "gzira-united",
       "away_rank": 2822,
       "away_elo": 694.5,
-      "p_home": 0.4792,
-      "p_draw": 0.2674,
-      "p_away": 0.2534,
-      "expected_score": 0.6129
+      "p_home": 0.41,
+      "p_draw": 0.2862,
+      "p_away": 0.3038,
+      "expected_score": 0.5531
     },
     {
       "fixture_id": "1659333",
       "date": "2027-01-16T17:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Malta",
       "round": "Second Stage - Main - 18",
       "status": "NS",
@@ -39212,16 +39215,17 @@
       "away_slug": "hamrun-spartans",
       "away_rank": 1140,
       "away_elo": 931.3,
-      "p_home": 0.3046,
-      "p_draw": 0.2865,
-      "p_away": 0.4089,
-      "expected_score": 0.4478
+      "p_home": 0.2541,
+      "p_draw": 0.2677,
+      "p_away": 0.4782,
+      "expected_score": 0.388
     },
     {
       "fixture_id": "1659334",
       "date": "2027-01-16T17:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Malta",
       "round": "Second Stage - Main - 18",
       "status": "NS",
@@ -39235,16 +39239,17 @@
       "away_slug": "sliema-wanderers",
       "away_rank": 1741,
       "away_elo": 843.0,
-      "p_home": 0.3594,
-      "p_draw": 0.2972,
-      "p_away": 0.3434,
-      "expected_score": 0.508
+      "p_home": 0.305,
+      "p_draw": 0.2866,
+      "p_away": 0.4084,
+      "expected_score": 0.4483
     },
     {
       "fixture_id": "1659337",
       "date": "2027-01-16T17:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Malta",
       "round": "Second Stage - Main - 18",
       "status": "NS",
@@ -39258,16 +39263,17 @@
       "away_slug": "floriana",
       "away_rank": 1218,
       "away_elo": 918.8,
-      "p_home": 0.3223,
-      "p_draw": 0.2918,
-      "p_away": 0.3859,
-      "expected_score": 0.4682
+      "p_home": 0.2709,
+      "p_draw": 0.2746,
+      "p_away": 0.4545,
+      "expected_score": 0.4082
     },
     {
       "fixture_id": "1659335",
       "date": "2027-01-16T17:00:00+00:00",
       "competition": "Premier League",
       "competition_type": "league",
+      "neutral": "always-neutral country",
       "country": "Malta",
       "round": "Second Stage - Main - 18",
       "status": "NS",
@@ -39281,10 +39287,10 @@
       "away_slug": "mosta",
       "away_rank": 2798,
       "away_elo": 698.3,
-      "p_home": 0.6372,
-      "p_draw": 0.2101,
-      "p_away": 0.1527,
-      "expected_score": 0.7423
+      "p_home": 0.572,
+      "p_draw": 0.236,
+      "p_away": 0.192,
+      "expected_score": 0.69
     },
     {
       "fixture_id": "1555455",
@@ -51199,6 +51205,29 @@
       "p_draw": 0.1891,
       "p_away": 0.1256,
       "expected_score": 0.7798
+    },
+    {
+      "fixture_id": "1650326",
+      "date": "2027-01-21T16:45:00+00:00",
+      "competition": "Stars League",
+      "competition_type": "league",
+      "country": "Qatar",
+      "round": "Regular Season - 15",
+      "status": "NS",
+      "home_team_id": "2895",
+      "home_team": "Al Sadd",
+      "home_slug": "al-sadd",
+      "home_rank": 429,
+      "home_elo": 1110.0,
+      "away_team_id": "2898",
+      "away_team": "Al-Sailiya",
+      "away_slug": "al-sailiya",
+      "away_rank": 2468,
+      "away_elo": 749.5,
+      "p_home": 0.793,
+      "p_draw": 0.1359,
+      "p_away": 0.071,
+      "expected_score": 0.861
     }
   ],
   "estimated": [
