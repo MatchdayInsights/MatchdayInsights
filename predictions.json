@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T00:11:01+00:00",
+  "generated": "2026-12-31T00:34:10+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -50416,6 +50416,29 @@
       "p_draw": 0.2597,
       "p_away": 0.5039,
       "expected_score": 0.3662
+    },
+    {
+      "fixture_id": "1651101",
+      "date": "2027-01-21T00:30:00+00:00",
+      "competition": "Mineiro - 1",
+      "competition_type": "cup",
+      "country": "Brazil",
+      "round": "Regular Season - 5",
+      "status": "NS",
+      "home_team_id": "1062",
+      "home_team": "Atletico-MG",
+      "home_slug": "atletico-mg",
+      "home_rank": 420,
+      "home_elo": 1113.4,
+      "away_team_id": "125",
+      "away_team": "America Mineiro",
+      "away_slug": "america-mineiro",
+      "away_rank": 2156,
+      "away_elo": 790.4,
+      "p_home": 0.7639,
+      "p_draw": 0.1512,
+      "p_away": 0.0849,
+      "expected_score": 0.8395
     }
   ],
   "estimated": [
@@ -52693,6 +52716,31 @@
       "expected_score": 0.6462,
       "unranked": "away",
       "unranked_source": "placeholder:BRA_t4:known_tier:snapshot:2026"
+    },
+    {
+      "fixture_id": "1657052",
+      "date": "2027-01-21T00:30:00+00:00",
+      "competition": "Pernambucano - 1",
+      "competition_type": "cup",
+      "country": "Brazil",
+      "round": "Frevo - Regular Season - 6",
+      "status": "NS",
+      "home_team_id": "753",
+      "home_team": "Santa Cruz",
+      "home_slug": "santa-cruz",
+      "home_rank": 1756,
+      "home_elo": 840.2,
+      "away_team_id": "18319",
+      "away_team": "Íbis",
+      "away_slug": null,
+      "away_rank": null,
+      "away_elo": 615.1,
+      "p_home": 0.6743,
+      "p_draw": 0.194,
+      "p_away": 0.1317,
+      "expected_score": 0.7713,
+      "unranked": "away",
+      "unranked_source": "placeholder:BRA_t5:tier_unknown:static"
     }
   ]
 }
