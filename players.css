@@ -103,6 +103,17 @@
 .prh-y{font-size:10px;fill:var(--muted)}
 .prh small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
 .prh .pl-wn{margin:6px 0 0}
+/* Tap a season for its scores (rating-history.js, Greg, 2027-01) */
+.prh-hit{fill:transparent;cursor:pointer}
+.prh-e{fill:var(--surface2,#fff);stroke-width:2}
+.prh-hit.on{fill:var(--border2);fill-opacity:.35}
+.prh-d{margin-top:8px;background:var(--surface2);border:1px solid var(--border2);border-radius:12px;overflow:hidden}
+.prh-d .pr-top{padding:10px 12px 8px;gap:14px}
+.prh-d .pr-o{min-width:60px}
+.prh-d .pr-o b{font-size:40px}
+.prh-d small{display:block;padding:0 12px 10px;color:var(--muted);font-size:12px}
+.prh-dh{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 0;font-size:13px}
+.prh-dh button{background:none;border:0;color:var(--muted);font-size:20px;line-height:1;cursor:pointer;padding:0 2px}
 /* Player pages' Overview | Matches tabs (player-log.js, Greg, 2026-12). */
 .pl-tabs{display:flex;gap:6px;margin:6px 0 8px;border-bottom:1px solid var(--border2)}
 .pl-tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:inherit;font-size:15px;font-weight:700;padding:9px 12px 8px;cursor:pointer}
