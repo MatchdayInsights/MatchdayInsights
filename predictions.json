@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:41:20+00:00",
+  "generated": "2027-01-02T04:36:33+00:00",
   "horizon_days": 21,
   "model": {
     "description": "Davidson tie model on Elo ratings, nu fitted by maximum likelihood on this project's match history",
@@ -306,7 +306,7 @@
       "competition_type": "league",
       "country": "Australia",
       "round": "Regular Season - 11",
-      "status": "NS",
+      "status": "1H",
       "home_team_id": "942",
       "home_team": "Wellington Phoenix",
       "home_slug": "wellington-phoenix",
@@ -52404,6 +52404,29 @@
       "p_draw": 0.2851,
       "p_away": 0.4147,
       "expected_score": 0.4428
+    },
+    {
+      "fixture_id": "1657090",
+      "date": "2027-01-23T03:00:00+00:00",
+      "competition": "Liga MX",
+      "competition_type": "league",
+      "country": "Mexico",
+      "round": "Clausura - 3",
+      "status": "NS",
+      "home_team_id": "2312",
+      "home_team": "Atlante FC",
+      "home_slug": "atlante-fc",
+      "home_rank": 1371,
+      "home_elo": 894.6,
+      "away_team_id": "2295",
+      "away_team": "Cruz Azul",
+      "away_slug": "cruz-azul",
+      "away_rank": 243,
+      "away_elo": 1195.6,
+      "p_home": 0.1563,
+      "p_draw": 0.2127,
+      "p_away": 0.631,
+      "expected_score": 0.2627
     }
   ],
   "estimated": [
